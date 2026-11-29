@@ -1,7 +1,6 @@
 import React, { Component } from "react";
 import { Modal } from '@/components/Modal/Modal.jsx';
 import { ColorBoxLifeCycleClass } from '@/components/ColorBoxLifeCycle/ColorBoxLifeCycleClass.jsx';
-// import { ColorBoxLifeCycleHooksUseLocalStorage } from '@/components/ColorBoxLifeCycle/ColorBoxLifeCycleHooksUseLocalStorage.jsx';
 
 
 const colorBoxOptions = [
@@ -67,12 +66,12 @@ export class AppComplexFormsClass extends Component {
           type="button"
           onClick={this.toggleModal}
         >
-          Відкрити модалку
+          Відкрити модалку AppComplexFormsClass
         </button>
         {/*//! Модалка з кнопкою закриття модалки */}
         {showModal &&
           <Modal onClose={this.toggleModal} >
-            <h1>Це контент модалки як children</h1>
+            <h1>Це контент модалки як children AppComplexFormsClass</h1>
             <p>Lorem, ipsum dolor sit amet consectetur
               adipisicing elit. Omnis consequatur
               commodi ad totam doloremque nulla
@@ -91,7 +90,6 @@ export class AppComplexFormsClass extends Component {
         
         {/*//! Color Boxes */}
         <ColorBoxLifeCycleClass colorBoxes={colorBoxOptions} />
-        {/* <ColorBoxLifeCycleHooksUseLocalStorage colorBoxes={colorBoxOptions} /> */}
       </>
     );
   }
