@@ -31,6 +31,7 @@ import {
   AppCounterHooks, //! 7.2.Хук useState
   AppUseEffect1, //! 7.5.Хук useEffect (аналог componentDidMount + componentDidUpdate(за умовою)
   AppUseEffect2, //! 7.5.Хук useEffect (аналог componentDidUpdate(за умовою) + componentWillUnmount)
+  AppComplexFormsClass, //! 7.5.Хук useEffect (аналог componentDidUpdate(за умовою) + componentWillUnmount)
 } from '@/components/App';
 
 
@@ -39,7 +40,7 @@ createRoot(document.getElementById('root')).render(
     <BrowserRouter basename="/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks">
       <ThemeProvider theme={theme}>
         {/* //! Aircrafts */}
-        <App />
+        {/* <App /> */}
         {/* //! State */}
         {/* <AppColorBox />  */}
         {/* //! Debounce */}
@@ -61,6 +62,8 @@ createRoot(document.getElementById('root')).render(
         {/* <AppUseEffect1 /> */}
         {/* //! Hooks: useEffect як аналог componentDidUpdate() + componentWillUnmount() */}
         {/* <AppUseEffect2 /> */}
+        {/* //! Hooks: кастомний хук для модалки useToggle */}
+        <AppComplexFormsClass />
       </ThemeProvider>
     </BrowserRouter>
   </StrictMode>
