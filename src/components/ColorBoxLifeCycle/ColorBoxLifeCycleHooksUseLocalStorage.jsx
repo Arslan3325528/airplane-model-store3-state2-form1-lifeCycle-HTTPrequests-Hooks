@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useLocalStorage } from '@/hooks';
+import { useLocalStorage } from '@/hooks'; //! кастомний хук
 import css from "./ColorBoxLifeCycle.module.css";
 
 

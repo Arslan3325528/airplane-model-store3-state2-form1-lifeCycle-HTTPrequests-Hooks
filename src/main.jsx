@@ -58,14 +58,14 @@ createRoot(document.getElementById('root')).render(
         {/* <AppHTTPRequestAdvanced /> */}
         {/* //! Hooks: useState */}
         {/* <AppCounterHooks />  */}
-        <AppColorBox />
+        {/* <AppColorBox /> */}
         {/* //! Hooks: useEffect як аналог componentDidMount() + componentDidUpdate() */}
         {/* <AppUseEffect1 /> */}
         {/* //! Hooks: useEffect як аналог componentDidUpdate() + componentWillUnmount() */}
         {/* <AppUseEffect2 /> */}
         {/* //! Hooks: кастомний хук для модалки useToggle */}
         {/* <AppComplexFormsClass /> */}
-        {/* <AppComplexFormsHooks /> */}
+        <AppComplexFormsHooks />
       </ThemeProvider>
     </BrowserRouter>
   </StrictMode>

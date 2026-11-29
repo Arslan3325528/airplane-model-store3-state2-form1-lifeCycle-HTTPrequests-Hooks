@@ -1,7 +1,7 @@
 import React from "react";
 import { Modal } from '@/components/Modal/Modal.jsx';
 import { ColorBoxLifeCycleHooksUseLocalStorage } from '@/components/ColorBoxLifeCycle/ColorBoxLifeCycleHooksUseLocalStorage.jsx';
-import { useToggle } from '@/hooks/useToggle.js';
+import { useToggle } from '@/hooks/useToggle.js'; //! кастомний хук
 
 
 const colorBoxOptions = [
