@@ -64,8 +64,8 @@ createRoot(document.getElementById('root')).render(
         {/* //! Hooks: useEffect як аналог componentDidUpdate() + componentWillUnmount() */}
         {/* <AppUseEffect2 /> */}
         {/* //! Hooks: кастомний хук для модалки useToggle */}
-        {/* <AppComplexFormsClass /> */}
-        <AppComplexFormsHooks />
+        <AppComplexFormsClass />
+        {/* <AppComplexFormsHooks /> */}
       </ThemeProvider>
     </BrowserRouter>
   </StrictMode>

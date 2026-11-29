@@ -16,45 +16,24 @@ const colorBoxOptions = [
 
 export class AppComplexFormsClass extends Component {
   state = {
-    formInputLogin: "",
-    formInputPassword: "",
-    formRadioButtonExperience: "",
-    formSelectAge: "",
     showModal: false, //! контроль відкриття/закриття модального вікна
   };
 
-  submitForm = (data) => {
-    console.log("✅Дані форми:", data);
-    this.setState({
-      formInputLogin: data.inputLogin,
-      formInputPassword: data.inputPassword,
-      formRadioButtonExperience: data.experience,
-      formSelectAge: data.age
-    });
-  };
-
   //! Відкриття/закриття модального вікна
-  toggleModal = () => { //? з деструктурізацією
+  toggleModal = () => {
     console.log("🌀toggleModal");
     this.setState(({ showModal }) => ({
       showModal: !showModal
     }));
   };
 
+
   render() {
     const {
-      formInputLogin,
-      formInputPassword,
-      formRadioButtonExperience,
-      formSelectAge,
       showModal, //! контроль відкриття/закриття модального вікна
     } = this.state;
 
     console.log("----------------------------------------------");
-    console.log("✅Значення в App formInputLogin:", formInputLogin);
-    console.log("✅Значення в App formInputPassword:", formInputPassword);
-    console.log("✅Значення в App formRadioButtonExperience:", formRadioButtonExperience);
-    console.log("✅Значення в App formSelectAge:", formSelectAge);
     console.log("❇️Контроль відкриття/закриття модального вікна:", showModal);
     console.log("______________________________________________");
 
@@ -68,6 +47,7 @@ export class AppComplexFormsClass extends Component {
         >
           Відкрити модалку AppComplexFormsClass
         </button>
+        
         {/*//! Модалка з кнопкою закриття модалки */}
         {showModal &&
           <Modal onClose={this.toggleModal} >
