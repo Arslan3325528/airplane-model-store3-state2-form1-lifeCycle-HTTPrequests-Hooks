@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 
 //? useRef() — це один з основних React-хуків, який дозволяє зберігати значення між рендерами компонента, не викликаючи повторного рендеру при його зміні.
 //? Найчастіше useRef використовують для:
-//?    1. Отримання доступу до DOM - елементів.
+//?    1. Отримання доступу до DOM-елементів.
 //?    2. Зберігання ідентифікаторів таймерів(setInterval, setTimeout).
 //?    3. Зберігання попереднього значення state або props.
 //?    4. Зберігання будь - яких значень, які повинні зберігатися між рендерами, але не впливати на відображення JSX.
@@ -13,7 +13,8 @@ export const AppUseRef = () => {
         'color: white; background-color: #D33F49',
     );
 
-    //todo: 0.1.Використання: const myRef = useRef(initialValue);
+    // -------------------------------------------------------------------------------
+    //todo: 0.1. Використання: const myRef = useRef(initialValue);
     const myRef = useRef(0);
 
     //todo: Результатом виклику useRef() буде об'єкт із властивістю 'current' та значенням 0:
@@ -27,7 +28,9 @@ export const AppUseRef = () => {
     //! Головна особливість хука useRef():
     //! зміна myRef.current сама собою НЕ ВИКЛИКАЄ повторний рендер компонента.
 
-    //* ПРИКЛАД-1. Відмінність useRef() від useState()
+
+    // -------------------------------------------------------------------------------
+    //todo: 0.2. Відмінність useRef() від useState()
     const [countState, setCountState] = useState(0);
     const countRef = useRef(0);
     console.log("🔄 Компонент відрендерився");
@@ -43,6 +46,10 @@ export const AppUseRef = () => {
     };
 
 
+    // -------------------------------------------------------------------------------
+    //todo: 1. Отримання доступу до DOM-елементів
+    
+
     return (
         <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto" }}>
             <h1 style={{ color: "darkgrey", textAlign: "center" }} >
@@ -50,7 +57,7 @@ export const AppUseRef = () => {
             </h1>
             <br />
 
-            {/* //* ПРИКЛАД-1. Відмінність useRef() від useState() */}
+            {/* //todo: 0.2.Відмінність useRef() від useState() */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <h2>useState: {countState}</h2>
                 <button onClick={incrementState}>
