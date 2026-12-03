@@ -18,11 +18,11 @@ export const AppUseRef = () => {
 
     //todo: Результатом виклику useRef() буде об'єкт із властивістю 'current' та значенням 0:
     console.log("myRef:", myRef); //! myRef: {current: 0}
-    console.log("myRef.current:", myRef.current); //! myRef.current: 0
+    console.log("1-myRef.current:", myRef.current); //! myRef.current: 0
 
     //todo: Ьщжна змінити значення властивості 'current' на інше:
     myRef.current = 19;
-    console.log("myRef.current-new:", myRef.current); //! myRef.current: 19
+    console.log("2-myRef.current:", myRef.current); //! myRef.current: 19
 
     //! Головна особливість хука useRef():
     //! зміна myRef.current сама собою НЕ ВИКЛИКАЄ повторний рендер компонента.
@@ -31,6 +31,7 @@ export const AppUseRef = () => {
     const [countState, setCountState] = useState(0);
     const countRef = useRef(0);
     console.log("🔄 Компонент відрендерився");
+    console.log("💲countState:", countState);
 
     const incrementState = () => {
         setCountState(prev => prev + 1);
@@ -38,27 +39,30 @@ export const AppUseRef = () => {
 
     const incrementRef = () => {
         countRef.current += 1;
-        console.log("countRef:", countRef.current);
+        console.log("♻️countRef:", countRef.current);
     };
-    
+
 
     return (
-        <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto"}}>
+        <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto" }}>
             <h1 style={{ color: "darkgrey", textAlign: "center" }} >
                 Вивчаємо хук useReff
             </h1>
             <br />
 
-            <h2>useState: {countState}</h2>
-            <button onClick={incrementState}>
-                Збільшити  <b>useState</b>
-            </button>
-            <br />
+            {/* //* ПРИКЛАД-1. Відмінність useRef() від useState() */}
+            <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                <h2>useState: {countState}</h2>
+                <button onClick={incrementState}>
+                    Збільшити  <b>useState</b>
+                </button>
+                <br />
+                <h2>useRef: {countRef.current}</h2>
+                <button onClick={incrementRef}>
+                    Збільшити  <b>useRef</b>
+                </button>
+            </div>
 
-            <h2>useRef: {countRef.current}</h2>
-            <button onClick={incrementRef}>
-                Збільшити  <b>useRef</b>
-            </button>
 
         </div>
     );
