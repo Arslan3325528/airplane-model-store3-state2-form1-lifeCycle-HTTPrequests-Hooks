@@ -32,7 +32,8 @@ import {
   AppUseEffect1, //! 7.5.Хук useEffect (аналог componentDidMount + componentDidUpdate(за умовою)
   AppUseEffect2, //! 7.5.Хук useEffect (аналог componentDidUpdate(за умовою) + componentWillUnmount)
   AppComplexFormsClass, 
-  AppComplexFormsHooks, //! 7.7. Кастомний хук для модалки useToggle
+  AppComplexFormsHooks, //! 7.7.Кастомний хук для модалки useToggle
+  AppUseRef, //! 7.8.Хук UseRef
 } from '@/components/App';
 
 
@@ -65,7 +66,9 @@ createRoot(document.getElementById('root')).render(
         {/* <AppUseEffect2 /> */}
         {/* //! Hooks: кастомний хук для модалки useToggle */}
         {/* <AppComplexFormsClass /> */}
-        <AppComplexFormsHooks />
+        {/* <AppComplexFormsHooks /> */}
+        {/* //! Hooks: useRef */}
+        <AppUseRef />
       </ThemeProvider>
     </BrowserRouter>
   // </StrictMode>
