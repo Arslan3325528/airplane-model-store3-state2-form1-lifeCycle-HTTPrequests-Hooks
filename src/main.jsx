@@ -37,7 +37,7 @@ import {
 
 
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
+  // <StrictMode>
     <BrowserRouter basename="/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks">
       <ThemeProvider theme={theme}>
         {/* //! Aircrafts */}
@@ -58,15 +58,15 @@ createRoot(document.getElementById('root')).render(
         {/* <AppHTTPRequestAdvanced /> */}
         {/* //! Hooks: useState */}
         {/* <AppCounterHooks />  */}
-        <AppColorBox />
+        {/* <AppColorBox /> */}
         {/* //! Hooks: useEffect як аналог componentDidMount() + componentDidUpdate() */}
         {/* <AppUseEffect1 /> */}
         {/* //! Hooks: useEffect як аналог componentDidUpdate() + componentWillUnmount() */}
         {/* <AppUseEffect2 /> */}
         {/* //! Hooks: кастомний хук для модалки useToggle */}
         {/* <AppComplexFormsClass /> */}
-        {/* <AppComplexFormsHooks /> */}
+        <AppComplexFormsHooks />
       </ThemeProvider>
     </BrowserRouter>
-  </StrictMode>
+  // </StrictMode>
 );

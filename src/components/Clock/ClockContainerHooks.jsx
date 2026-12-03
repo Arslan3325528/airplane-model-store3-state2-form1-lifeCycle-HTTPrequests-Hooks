@@ -60,7 +60,7 @@ export function ClockContainerHooks() {
 
             {/*//! Умовне монтування компонента Clock */}
             {isClockVisible && <ClockHooks />}
-            {/* {isClockVisible && <ClockHooksUseRef />} */}
+            {isClockVisible && <ClockHooksUseRef />}
         </div>
     );
 };

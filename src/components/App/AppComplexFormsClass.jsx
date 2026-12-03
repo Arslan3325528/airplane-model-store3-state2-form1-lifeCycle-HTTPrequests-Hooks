@@ -50,7 +50,9 @@ export class AppComplexFormsClass extends Component {
         
         {/*//! Модалка з кнопкою закриття модалки */}
         {showModal &&
-          <Modal onClose={this.toggleModal} >
+          <Modal
+            onClose={this.toggleModal}
+          >
             <h1>Це контент модалки як children AppComplexFormsClass</h1>
             <p>Lorem, ipsum dolor sit amet consectetur
               adipisicing elit. Omnis consequatur
@@ -67,7 +69,7 @@ export class AppComplexFormsClass extends Component {
               Закрити модалку
             </button>
           </Modal>}
-        
+
         {/*//! Color Boxes */}
         <ColorBoxLifeCycleClass colorBoxes={colorBoxOptions} />
       </>

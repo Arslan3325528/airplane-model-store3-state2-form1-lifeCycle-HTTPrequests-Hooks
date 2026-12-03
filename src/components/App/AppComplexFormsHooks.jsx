@@ -17,6 +17,7 @@ const colorBoxOptions = [
 
 export function AppComplexFormsHooks() {
   //! 1. Використання кастомного хука useToggle
+  console.log("🔄useToggle():", useToggle());
   const {
     isOpen,
     open,
@@ -35,14 +36,20 @@ export function AppComplexFormsHooks() {
       {/*//! Кнопка відкриття модалки */}
       <button
         type="button"
-        onClick={open}
+        // onClick={open}
+        //* або
+        onClick={toggle}
       >
         Відкрити модалку AppComplexFormsHooks
       </button>
 
       {/*//! Модалка з кнопкою закриття модалки */}
       {isOpen &&
-        <Modal onClose={close}>
+        <Modal
+          // onClose={close}
+          //* або
+          onClose={toggle}
+        >
           <h1>
             Це контент модалки як children AppComplexFormsHooks
           </h1>
@@ -57,7 +64,9 @@ export function AppComplexFormsHooks() {
           </p>
           <button
             type="button"
-            onClick={close}
+            // onClick={close}
+            //* або
+            onClick={toggle}
           >
             Закрити модалку
           </button>

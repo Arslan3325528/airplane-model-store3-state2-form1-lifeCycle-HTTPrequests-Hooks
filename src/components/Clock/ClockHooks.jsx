@@ -12,7 +12,7 @@ export function ClockHooks() {
 
     //! Створення таймера
     const intervalId = setInterval(() => {
-      console.log("⏱️ ClockHooks: спрацював setInterval");
+      console.log(`⏱️ ClockHooks: спрацював setInterval з таймером ${intervalId}`);
       setTime(new Date().toLocaleTimeString());
     }, 1000);
 
@@ -21,12 +21,9 @@ export function ClockHooks() {
     //! Аналог componentWillUnmount
     return () => {
       console.log('3️⃣❗️❗️❗️ ClockHooks cleanup useEffect');
-
       //! Видалення таймера
       clearInterval(intervalId);
-      console.log(
-        `❌ Таймер ${intervalId} видалено`
-      );
+      console.log(`❌ Таймер ${intervalId} видалено`);
     };
   }, []);
 
@@ -36,7 +33,7 @@ export function ClockHooks() {
     console.log("🕒 Поточний час:", time);
   }, [time]);
 
-  console.log("0️⃣❗️❗️❗️ ClockHooks render");
+  console.log("0️⃣❗️❗️❗️ render - ClockHooks");
 
 
   return (
