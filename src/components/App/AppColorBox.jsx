@@ -40,9 +40,10 @@ export function AppColorBox() {
       
       {/* //! Hooks: useState + useEffect + кастомні хуки */}
       {/* <ColorBoxLifeCycleClass colorBoxes={colorBoxOptions} /> */}
-      <ColorBoxLifeCycleHooks colorBoxes={colorBoxOptions} />
-      <ColorBoxLifeCycleHooksUseLocalStorage colorBoxes={colorBoxOptions} />
-      {/* <ColorBoxLifeCycleHooksUseRef colorBoxes={colorBoxOptions} /> */}
+      {/* <ColorBoxLifeCycleHooks colorBoxes={colorBoxOptions} /> */}
+      {/* <ColorBoxLifeCycleHooksUseLocalStorage colorBoxes={colorBoxOptions} /> */}
+      {/* //! Hooks: useState + useEffect + useRef */}
+      <ColorBoxLifeCycleHooksUseRef colorBoxes={colorBoxOptions} />
     </>
   )
 };

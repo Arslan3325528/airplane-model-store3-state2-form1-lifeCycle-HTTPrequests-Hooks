@@ -11,19 +11,24 @@ export function ColorBoxLifeCycleHooksUseLocalStorage({ colorBoxes }) {
     //     return saved !== null ? JSON.parse(saved) : null;
     // });
     // todo: var.2
-    const [activeButtonIdx, setActiveButtonIdx] = useState(() =>
-        JSON.parse(localStorage.getItem("activeButtonIdx")) ?? null
-    );
+    // const [activeButtonIdx, setActiveButtonIdx] = useState(() =>
+    //     JSON.parse(localStorage.getItem("activeButtonIdx")) ?? null
+    // );
+    // todo: var.3
+    //! 1.Кастомний хук з selectedButtonsIdx для роботи з localStorage
+    const [activeButtonIdx, setActiveButtonIdx] = useLocalStorage("activeButtonIdx", null);
 
-    //! 2.Кастомний хук для роботи з localStorage
+    //! 2.Кастомний хук з selectedButtonsIdx для роботи з localStorage
     const [selectedButtonsIdx, setSelectedButtonsIdx] = useLocalStorage("selectedIdx", []);
 
+
     //! 3(4).localStorage - Оновлення(синхронізація) localStorage при кожній зміні activeButtonIdx
-    useEffect(() => {
-        console.log("3️⃣❗️.componentDidUpdate --> useEffect3: [activeButtonIdx]");
-        //todo: Оновлення localStorage "activeButtonIdx":
-        localStorage.setItem("activeButtonIdx", JSON.stringify(activeButtonIdx));
-    }, [activeButtonIdx]);
+    // todo: var.3 Заміняємо на кастомний хук з selectedButtonsIdx для роботи з localStorage
+    // useEffect(() => {
+    //     console.log("3️⃣❗️.componentDidUpdate --> useEffect3: [activeButtonIdx]");
+    //     //todo: Оновлення localStorage "activeButtonIdx":
+    //     localStorage.setItem("activeButtonIdx", JSON.stringify(activeButtonIdx));
+    // }, [activeButtonIdx]);
 
 
     //! 4(5).Функція вибору/видалення кольору
