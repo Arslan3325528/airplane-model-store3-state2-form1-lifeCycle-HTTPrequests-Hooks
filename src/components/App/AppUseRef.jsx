@@ -18,6 +18,11 @@ export const AppUseRef = () => {
 
     //todo: Результатом виклику useRef() буде об'єкт із властивістю 'current' та значенням 0:
     console.log("countRef:", countRef); //! countRef: {current: 0}
+    console.log("countRef.current:", countRef.current); //! countRef.current: 0
+
+    //todo: Ьщжна змінити значення властивості 'current' на інше:
+    countRef.current = 19;
+    console.log("countRef.current-new:", countRef.current); //! countRef.current: 19
     
 
     return (
