@@ -14,15 +14,32 @@ export const AppUseRef = () => {
     );
 
     //todo: 0.1.Використання: const myRef = useRef(initialValue);
-    const countRef = useRef(0);
+    const myRef = useRef(0);
 
     //todo: Результатом виклику useRef() буде об'єкт із властивістю 'current' та значенням 0:
-    console.log("countRef:", countRef); //! countRef: {current: 0}
-    console.log("countRef.current:", countRef.current); //! countRef.current: 0
+    console.log("myRef:", myRef); //! myRef: {current: 0}
+    console.log("myRef.current:", myRef.current); //! myRef.current: 0
 
     //todo: Ьщжна змінити значення властивості 'current' на інше:
-    countRef.current = 19;
-    console.log("countRef.current-new:", countRef.current); //! countRef.current: 19
+    myRef.current = 19;
+    console.log("myRef.current-new:", myRef.current); //! myRef.current: 19
+
+    //! Головна особливість хука useRef():
+    //! зміна myRef.current сама собою НЕ ВИКЛИКАЄ повторний рендер компонента.
+
+    //* ПРИКЛАД-1. Відмінність useRef() від useState()
+    const [countState, setCountState] = useState(0);
+    const countRef = useRef(0);
+    console.log("🔄 Компонент відрендерився");
+
+    const incrementState = () => {
+        setCountState(prev => prev + 1);
+    };
+
+    const incrementRef = () => {
+        countRef.current += 1;
+        console.log("countRef:", countRef.current);
+    };
     
 
     return (
@@ -31,6 +48,17 @@ export const AppUseRef = () => {
                 Вивчаємо хук useReff
             </h1>
             <br />
+
+            <h2>useState: {countState}</h2>
+            <button onClick={incrementState}>
+                Збільшити  <b>useState</b>
+            </button>
+            <br />
+
+            <h2>useRef: {countRef.current}</h2>
+            <button onClick={incrementRef}>
+                Збільшити  <b>useRef</b>
+            </button>
 
         </div>
     );
