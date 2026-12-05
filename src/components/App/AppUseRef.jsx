@@ -85,10 +85,10 @@ export const AppUseRef = () => {
         // inputRef.current.blur();
         // inputRef.current.select();
         // inputRef.current.scrollIntoView();
-        console.log("inputRef.current_handleFocus:", inputRef.current);
+        console.log("♻️♻️inputRef.current_handleFocus:", inputRef.current);
     };
 
-    console.log("inputRef.current:", inputRef.current);
+    console.log("♻️inputRef.current:", inputRef.current);
 
 
     // -------------------------------------------------------------------------------
@@ -144,13 +144,34 @@ export const AppUseRef = () => {
 
     useEffect(() => {
         prevCountRef.current = count;
-        console.log("🔂prevCountRef.current_useEffect:", prevCountRef.current);
+        console.log("🔂♻️♻️prevCountRef.current_useEffect:", prevCountRef.current);
     }, [count]);
 
-    console.log("Попереднє значення {prevCountRef.current}:", prevCountRef.current);
-    console.log("Поточне значення {count}:", count);
+    console.log("♻️Попереднє значення {prevCountRef.current}:", prevCountRef.current);
+    console.log("💲Поточне значення {count}:", count);
     
 
+    // -------------------------------------------------------------------------------
+    console.log(
+        '%c--------- 4.Автоматична прокрутка до DOM-елементу --------- ',
+        'color: #D33F49',
+    );
+    //todo: 4.Автоматична прокрутка до DOM-елементу
+    const targetRef = useRef(null);
+
+    const handleScroll = () => {
+        targetRef.current.scrollIntoView({
+            behavior: 'smooth', //! плавне прокручування 
+            block: 'center', //! елемент розташований приблизно по центру вертикально видимої області.
+            inline: 'nearest', //! мінімум зсуву по горизонталі
+            // block: 'start', //! верхній край елемента притискається до видимої області.
+            // inline: 'start', //! лівий край елемента притискається до видимої області.
+        });
+
+        console.log("♻️♻️targetRef.current_handleScroll:", targetRef.current);
+    };
+
+    console.log("♻️targetRef.current:", targetRef.current);
     // -------------------------------------------------------------------------------
 
 
@@ -237,6 +258,25 @@ export const AppUseRef = () => {
                 3. prevCountRef.current поки що містить 1.<br />
                 4. На екрані відображається поточне значення 2 та попереднє 1.<br />
                 5. Після рендеру useEffect записує в ref нове значення 2.<br />
+            </div>
+
+            {/* //todo: 4.Автоматична прокрутка до DOM-елементу */}
+            <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                <br />
+                4.Автоматична прокрутка до DOM-елементу
+                <button onClick={handleScroll}>
+                    Перейти до останнього елемента
+                </button>
+                <br />
+                <div style={{ height: "1000px", outline: "1px solid red" }}>
+                    Тут великий контент-1...
+                </div>
+                <h2 ref={targetRef}>
+                    Цільовий елемент
+                </h2>
+                <div style={{ height: "1000px", outline: "1px solid blue" }}>
+                    Тут великий контент-2...
+                </div>
             </div>
             
 
