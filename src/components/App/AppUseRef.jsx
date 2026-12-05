@@ -14,8 +14,11 @@ export const AppUseRef = () => {
     );
 
     // -------------------------------------------------------------------------------
+    console.log(
+        '%c--------- 0.1.Використання: const myRef = useRef(initialValue --------- ',
+        'color: #D33F49',
+    );
     //todo: 0.1.Використання: const myRef = useRef(initialValue);
-    console.log("--------- 0.1.Використання: const myRef = useRef(initialValue ---------");
     const myRef = useRef(0);
 
     //todo: Результатом виклику useRef() буде об'єкт із властивістю 'current' та значенням 0:
@@ -31,7 +34,10 @@ export const AppUseRef = () => {
 
 
     // -------------------------------------------------------------------------------
-    console.log("--------- 0.2.Відмінність useRef() від useState() ---------");
+    console.log(
+        '%c--------- 0.2.Відмінність useRef() від useState() --------- ',
+        'color: #D33F49',
+    );
     //todo: 0.2.Відмінність useRef() від useState()
     const [countState, setCountState] = useState(0);
     const countRef = useRef(0);
@@ -62,7 +68,10 @@ export const AppUseRef = () => {
 
 
     // -------------------------------------------------------------------------------
-    console.log("--------- 1.Отримання доступу до DOM-елементів ---------");
+    console.log(
+        '%c--------- 1.Отримання доступу до DOM-елементів --------- ',
+        'color: #D33F49',
+    );
     //todo: 1.Отримання доступу до DOM-елементів
     //! Створюємо ref
     const inputRef = useRef(null);
@@ -76,11 +85,17 @@ export const AppUseRef = () => {
         // inputRef.current.blur();
         // inputRef.current.select();
         // inputRef.current.scrollIntoView();
+        console.log("inputRef.current_handleFocus:", inputRef.current);
     };
+
+    console.log("inputRef.current:", inputRef.current);
 
 
     // -------------------------------------------------------------------------------
-    console.log("--------- 2.Зберігання ідентифікатора таймера ---------");
+    console.log(
+        '%c--------- 2.Зберігання ідентифікатора таймера --------- ',
+        'color: #D33F49',
+    );
     //todo: 2.Зберігання ідентифікатора таймера
     const [seconds, setSeconds] = useState(0);
 
@@ -89,7 +104,11 @@ export const AppUseRef = () => {
 
     //! ▶️ Запуск таймера
     const startTimer = () => {
+        //! Ця перевірка не дозволяє запустити 
+        //! кілька інтервалів одночасно 
+        //! при повторному натисканні кнопки Старт:
         if (intervalRef.current !== null) return;
+
         intervalRef.current = setInterval(() => {
             setSeconds(prev => prev + 1);
         }, 1000);
@@ -110,6 +129,29 @@ export const AppUseRef = () => {
     };
 
     console.log("⏱️seconds:", seconds);
+
+
+    // -------------------------------------------------------------------------------
+    console.log(
+        '%c--------- 3.Зберігання попереднього значення state --------- ',
+        'color: #D33F49',
+    );
+    //todo: 3.Зберігання попереднього значення state
+    const [count, setCount] = useState(0);
+
+    //! Зберігаємо попереднє значення
+    const prevCountRef = useRef(null);
+
+    useEffect(() => {
+        prevCountRef.current = count;
+        console.log("🔂prevCountRef.current_useEffect:", prevCountRef.current);
+    }, [count]);
+
+    console.log("Попереднє значення {prevCountRef.current}:", prevCountRef.current);
+    console.log("Поточне значення {count}:", count);
+    
+
+    // -------------------------------------------------------------------------------
 
 
     return (
@@ -170,6 +212,31 @@ export const AppUseRef = () => {
                 <button onClick={resetTimer}>
                     ↩️Скинути
                 </button>
+            </div>
+
+            {/* //todo: 3.Зберігання попереднього значення state */}
+            <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                <br />
+                3.Зберігання попереднього значення state
+                <h2>Попереднє значення: {prevCountRef.current ?? "null"}</h2>
+                <h2>Поточне значення: {count}</h2>
+                <button onClick={() => setCount(prev => prev + 1)}>
+                    Збільшити
+                </button>
+                <br />
+            
+                <h3>Після натискання кнопки «Збільшити»:</h3>
+                1. Викликається setCount, і count стає 1.<br />
+                2. React повторно рендерит компонент.<br />
+                3. На цьому рендері prevCountRef.current все ще містить null.<br />
+                4. Після рендеру запускається використання useEffect.<br />
+                5. У prevCountRef.current записується 1.<br />
+                <h3>При наступному натисканні кнопки «Збільшити»:</h3>
+                1. count стає 2.<br />
+                2. Компонент повторно рендерується.<br />
+                3. prevCountRef.current поки що містить 1.<br />
+                4. На екрані відображається поточне значення 2 та попереднє 1.<br />
+                5. Після рендеру useEffect записує в ref нове значення 2.<br />
             </div>
             
 
