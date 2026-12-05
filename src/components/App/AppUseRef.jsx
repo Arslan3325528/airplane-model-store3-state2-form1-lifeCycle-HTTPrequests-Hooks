@@ -30,25 +30,41 @@ export const AppUseRef = () => {
 
 
     // -------------------------------------------------------------------------------
-    //todo: 0.2. Відмінність useRef() від useState()
+    console.log("--------- 0.2.Відмінність useRef() від useState() ---------");
+    //todo: 0.2.Відмінність useRef() від useState()
     const [countState, setCountState] = useState(0);
     const countRef = useRef(0);
     console.log("🔄 Компонент відрендерився");
     console.log("💲countState:", countState);
+    console.log("♻️countRef:", countRef.current);
 
+    //* Натискаємо «Збільшити useState»
+    //* Викликається повторний рендер
+    //*     - countState збільшується на 1.
+    //*     - React знову виконує функцію компонента.
+    //*     - JSX оновлюється.
+    //*     - На екрані з'являється нове значення. 
     const incrementState = () => {
         setCountState(prev => prev + 1);
     };
 
+    //! Натискаємо «Збільшити useRef»
+    //! Повторного рендеру немає
+    //!     - countRef.current збільшується на 1.
+    //!     - Значення зберігається в об'єкті ref.
+    //!     - React не виконує повторного рендеру.
+    //!     - На екрані залишається колишнє значення.
     const incrementRef = () => {
         countRef.current += 1;
-        console.log("♻️countRef:", countRef.current);
+        console.log("♻️♻️countRef__incrementRef:", countRef.current);
     };
 
 
     // -------------------------------------------------------------------------------
-    //todo: 1. Отримання доступу до DOM-елементів
-    
+    console.log("--------- 1.Отримання доступу до DOM-елементів ---------");
+    //todo: 1.Отримання доступу до DOM-елементів
+
+
 
     return (
         <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto" }}>
@@ -59,6 +75,7 @@ export const AppUseRef = () => {
 
             {/* //todo: 0.2.Відмінність useRef() від useState() */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                0.2.Відмінність useRef() від useState()
                 <h2>useState: {countState}</h2>
                 <button onClick={incrementState}>
                     Збільшити  <b>useState</b>
