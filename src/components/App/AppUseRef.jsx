@@ -172,12 +172,15 @@ export const AppUseRef = () => {
     };
 
     console.log("♻️targetRef.current:", targetRef.current);
-    // -------------------------------------------------------------------------------
 
+
+    // -------------------------------------------------------------------------------
+    
 
     return (
         <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto" }}>
             <h1 style={{ color: "darkgrey", textAlign: "center" }} >
+                <p style={{ color: "darkred" }}></p>
                 Вивчаємо хук useReff
             </h1>
             <br />
@@ -185,7 +188,7 @@ export const AppUseRef = () => {
             {/* //todo: 0.2.Відмінність useRef() від useState() */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <br />
-                0.2.Відмінність useRef() від useState()
+                <p style={{ color: "darkred" }}>0.2.Відмінність useRef() від useState()</p>
                 <h2>useState: {countState}</h2>
                 <button onClick={incrementState}>
                     Збільшити  <b>useState</b>
@@ -201,7 +204,7 @@ export const AppUseRef = () => {
             {/* //todo: 01.Отримання доступу до DOM-елементів */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <br />
-                1.Отримання доступу до DOM-елементів
+                <p style={{ color: "darkred" }}>1.Отримання доступу до DOM-елементів</p>
                 <input
                     //! Після того як React створить DOM-елемент input
                     //! і приєднає його до DOM, React автоматично запише
@@ -220,7 +223,7 @@ export const AppUseRef = () => {
             {/* //todo: 2.Зберігання ідентифікатора таймера */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <br />
-                2.Зберігання ідентифікатора таймера
+                <p style={{ color: "darkred" }}>2.Зберігання ідентифікатора таймера</p>
                 <h2>Таймер: {seconds} сек.</h2>
                 <button onClick={startTimer}>
                     ▶️Старт
@@ -238,14 +241,13 @@ export const AppUseRef = () => {
             {/* //todo: 3.Зберігання попереднього значення state */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <br />
-                3.Зберігання попереднього значення state
+                <p style={{ color: "darkred" }}>3.Зберігання попереднього значення state</p>
                 <h2>Попереднє значення: {prevCountRef.current ?? "null"}</h2>
                 <h2>Поточне значення: {count}</h2>
                 <button onClick={() => setCount(prev => prev + 1)}>
                     Збільшити
                 </button>
                 <br />
-            
                 <h3>Після натискання кнопки «Збільшити»:</h3>
                 1. Викликається setCount, і count стає 1.<br />
                 2. React повторно рендерит компонент.<br />
@@ -263,7 +265,7 @@ export const AppUseRef = () => {
             {/* //todo: 4.Автоматична прокрутка до DOM-елементу */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <br />
-                4.Автоматична прокрутка до DOM-елементу
+                <p style={{ color: "darkred" }}>4.Автоматична прокрутка до DOM-елементу</p>
                 <button onClick={handleScroll}>
                     Перейти до останнього елемента
                 </button>
@@ -277,9 +279,9 @@ export const AppUseRef = () => {
                 <div style={{ height: "1000px", outline: "1px solid blue" }}>
                     Тут великий контент-2...
                 </div>
+                <br />
             </div>
             
-
         </div>
     );
 };
