@@ -8,6 +8,26 @@ import { useState, useEffect, useRef } from "react";
 //?    4. Зберігання попереднього значення state або props.
 
 
+
+const Player = ({ source }) => {
+    const playerRef = useRef();
+    const play = () => playerRef.current.play();
+    const pause = () => playerRef.current.pause();
+
+    return (
+        <div>
+            <video ref={playerRef} src={source}>
+                На жаль, ваш браузер не підтримує вбудовані відео.
+            </video>
+            <div>
+                <button onClick={play}>Play</button>
+                <button onClick={pause}>Pause</button>
+            </div>
+        </div>
+    );
+};
+
+
 export const AppUseRef = () => {
     console.log(
         '%c Вивчаємо хук useReff ',
@@ -177,6 +197,15 @@ export const AppUseRef = () => {
 
 
     // -------------------------------------------------------------------------------
+    console.log(
+        '%c--------- 6.Простий відеоплеєр --------- ',
+        'color: #D33F49',
+    );
+    //todo: 6.Простий відеоплеєр
+
+
+
+    // -------------------------------------------------------------------------------
 
 
     return (
@@ -283,6 +312,14 @@ export const AppUseRef = () => {
                 <div style={{ height: "1000px", backgroundColor: "lightgrey", outline: "1px solid blue" }}>
                     Тут великий контент-2...
                 </div>
+                <br />
+            </div>
+
+            {/* //todo: 6.Простий відеоплеєр */}
+            <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                <br />
+                <p style={{ color: "darkred" }}>6.Простий відеоплеєр</p>
+                <Player source="https://www.youtube.com/watch?v=vuM5NDEMAEE" />
                 <br />
             </div>
             
