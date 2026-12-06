@@ -319,7 +319,7 @@ export const AppUseRef = () => {
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <br />
                 <p style={{ color: "darkred" }}>6.Простий відеоплеєр</p>
-                <Player source="<http://techslides.com/demos/sample-videos/small.mp4>" />
+                <Player source="http://techslides.com/demos/sample-videos/small.mp4" />
                 <br />
             </div>
             
