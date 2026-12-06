@@ -2,10 +2,11 @@ import { useState, useEffect, useRef } from "react";
 
 //? useRef() — це один з основних React-хуків, який дозволяє зберігати значення між рендерами компонента, не викликаючи повторного рендеру при його зміні.
 //? Найчастіше useRef використовують для:
-//?    1. Отримання доступу до DOM-елементів.
-//?    2. Зберігання ідентифікаторів таймерів(setInterval, setTimeout).
-//?    3. Зберігання попереднього значення state або props.
-//?    4. Зберігання будь - яких значень, які повинні зберігатися між рендерами, але не впливати на відображення JSX.
+//?    1. Зберігання будь-яких значень, які повинні зберігатися між рендерами, але не повинні впливати на відображення JSX.
+//?    2. Отримання доступу до DOM-елементів.
+//?    3. Зберігання ідентифікаторів таймерів(setInterval, setTimeout).
+//?    4. Зберігання попереднього значення state або props.
+
 
 export const AppUseRef = () => {
     console.log(
@@ -15,10 +16,10 @@ export const AppUseRef = () => {
 
     // -------------------------------------------------------------------------------
     console.log(
-        '%c--------- 0.1.Використання: const myRef = useRef(initialValue --------- ',
+        '%c--------- 0.Використання: const myRef = useRef(initialValue --------- ',
         'color: #D33F49',
     );
-    //todo: 0.1.Використання: const myRef = useRef(initialValue);
+    //todo: 0.Використання: const myRef = useRef(initialValue);
     const myRef = useRef(0);
 
     //todo: Результатом виклику useRef() буде об'єкт із властивістю 'current' та значенням 0:
@@ -35,10 +36,11 @@ export const AppUseRef = () => {
 
     // -------------------------------------------------------------------------------
     console.log(
-        '%c--------- 0.2.Відмінність useRef() від useState() --------- ',
+        '%c--------- 1.Зберігання будь-яких значень між рендерами --------- \n-------------- Відмінність useRef() від useState() -------------',
         'color: #D33F49',
     );
-    //todo: 0.2.Відмінність useRef() від useState()
+    //todo: 1.Зберігання будь-яких значень між рендерами
+    //todo: Відмінність useRef() від useState()
     const [countState, setCountState] = useState(0);
     const countRef = useRef(0);
     console.log("🔄 Компонент відрендерився");
@@ -69,10 +71,10 @@ export const AppUseRef = () => {
 
     // -------------------------------------------------------------------------------
     console.log(
-        '%c--------- 1.Отримання доступу до DOM-елементів --------- ',
+        '%c--------- 2.Отримання доступу до DOM-елементів --------- ',
         'color: #D33F49',
     );
-    //todo: 1.Отримання доступу до DOM-елементів
+    //todo: 2.Отримання доступу до DOM-елементів
     //! Створюємо ref
     const inputRef = useRef(null);
 
@@ -93,10 +95,10 @@ export const AppUseRef = () => {
 
     // -------------------------------------------------------------------------------
     console.log(
-        '%c--------- 2.Зберігання ідентифікатора таймера --------- ',
+        '%c--------- 3.Зберігання ідентифікатора таймера --------- ',
         'color: #D33F49',
     );
-    //todo: 2.Зберігання ідентифікатора таймера
+    //todo: 3.Зберігання ідентифікатора таймера
     const [seconds, setSeconds] = useState(0);
 
     //! Зберігаємо ID таймера
@@ -133,10 +135,10 @@ export const AppUseRef = () => {
 
     // -------------------------------------------------------------------------------
     console.log(
-        '%c--------- 3.Зберігання попереднього значення state --------- ',
+        '%c--------- 4.Зберігання попереднього значення state --------- ',
         'color: #D33F49',
     );
-    //todo: 3.Зберігання попереднього значення state
+    //todo: 4.Зберігання попереднього значення state
     const [count, setCount] = useState(0);
 
     //! Зберігаємо попереднє значення
@@ -153,10 +155,10 @@ export const AppUseRef = () => {
 
     // -------------------------------------------------------------------------------
     console.log(
-        '%c--------- 4.Автоматична прокрутка до DOM-елементу --------- ',
+        '%c--------- 5.Автоматична прокрутка до DOM-елементу --------- ',
         'color: #D33F49',
     );
-    //todo: 4.Автоматична прокрутка до DOM-елементу
+    //todo: 5.Автоматична прокрутка до DOM-елементу
     const targetRef = useRef(null);
 
     const handleScroll = () => {
@@ -175,7 +177,7 @@ export const AppUseRef = () => {
 
 
     // -------------------------------------------------------------------------------
-    
+
 
     return (
         <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto" }}>
@@ -185,10 +187,12 @@ export const AppUseRef = () => {
             </h1>
             <br />
 
-            {/* //todo: 0.2.Відмінність useRef() від useState() */}
+            {/* //todo: 1.Зберігання будь-яких значень між рендерами */}
+            {/* //todo: Відмінність useRef() від useState() */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <br />
-                <p style={{ color: "darkred" }}>0.2.Відмінність useRef() від useState()</p>
+                <p style={{ color: "darkred" }}>1.Зберігання будь-яких значень між рендерами</p>
+                <p style={{ color: "darkred" }}>Відмінність useRef() від useState()</p>
                 <h2>useState: {countState}</h2>
                 <button onClick={incrementState}>
                     Збільшити  <b>useState</b>
@@ -201,10 +205,10 @@ export const AppUseRef = () => {
                 <br />
             </div>
 
-            {/* //todo: 01.Отримання доступу до DOM-елементів */}
+            {/* //todo: 2.Отримання доступу до DOM-елементів */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <br />
-                <p style={{ color: "darkred" }}>1.Отримання доступу до DOM-елементів</p>
+                <p style={{ color: "darkred" }}>2.Отримання доступу до DOM-елементів</p>
                 <input
                     //! Після того як React створить DOM-елемент input
                     //! і приєднає його до DOM, React автоматично запише
@@ -220,10 +224,10 @@ export const AppUseRef = () => {
                 </button>
             </div>
 
-            {/* //todo: 2.Зберігання ідентифікатора таймера */}
+            {/* //todo: 3.Зберігання ідентифікатора таймера */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <br />
-                <p style={{ color: "darkred" }}>2.Зберігання ідентифікатора таймера</p>
+                <p style={{ color: "darkred" }}>3.Зберігання ідентифікатора таймера</p>
                 <h2>Таймер: {seconds} сек.</h2>
                 <button onClick={startTimer}>
                     ▶️Старт
@@ -238,10 +242,10 @@ export const AppUseRef = () => {
                 </button>
             </div>
 
-            {/* //todo: 3.Зберігання попереднього значення state */}
+            {/* //todo: 4.Зберігання попереднього значення state */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <br />
-                <p style={{ color: "darkred" }}>3.Зберігання попереднього значення state</p>
+                <p style={{ color: "darkred" }}>4.Зберігання попереднього значення state</p>
                 <h2>Попереднє значення: {prevCountRef.current ?? "null"}</h2>
                 <h2>Поточне значення: {count}</h2>
                 <button onClick={() => setCount(prev => prev + 1)}>
@@ -262,21 +266,21 @@ export const AppUseRef = () => {
                 5. Після рендеру useEffect записує в ref нове значення 2.<br />
             </div>
 
-            {/* //todo: 4.Автоматична прокрутка до DOM-елементу */}
+            {/* //todo: 5.Автоматична прокрутка до DOM-елементу */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <br />
-                <p style={{ color: "darkred" }}>4.Автоматична прокрутка до DOM-елементу</p>
+                <p style={{ color: "darkred" }}>5.Автоматична прокрутка до DOM-елементу</p>
                 <button onClick={handleScroll}>
                     Перейти до останнього елемента
                 </button>
                 <br />
-                <div style={{ height: "1000px", outline: "1px solid red" }}>
+                <div style={{ height: "1000px", backgroundColor: "lightgrey", outline: "1px solid red" }}>
                     Тут великий контент-1...
                 </div>
                 <h2 ref={targetRef}>
                     Цільовий елемент
                 </h2>
-                <div style={{ height: "1000px", outline: "1px solid blue" }}>
+                <div style={{ height: "1000px", backgroundColor: "lightgrey", outline: "1px solid blue" }}>
                     Тут великий контент-2...
                 </div>
                 <br />
