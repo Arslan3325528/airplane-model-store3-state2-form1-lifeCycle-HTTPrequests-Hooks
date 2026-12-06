@@ -25,7 +25,7 @@ const Player = ({ source }) => {
             >
                 На жаль, ваш браузер не підтримує вбудовані відео.
             </video>
-            <div style={{ display: "flex", justifyContent: "center", gap: 20}}>
+            <div style={{ display: "flex", justifyContent: "flex-start", gap: 20}}>
                 <button onClick={play}>Play</button>
                 <button onClick={pause}>Pause</button>
             </div>
