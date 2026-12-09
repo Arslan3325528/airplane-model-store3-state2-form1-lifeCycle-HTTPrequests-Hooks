@@ -216,7 +216,7 @@ export const AppUseRef = () => {
         <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto" }}>
             <h1 style={{ color: "darkgrey", textAlign: "center" }} >
                 <p style={{ color: "darkred" }}></p>
-                Вивчаємо хук useReff
+                Вивчаємо хук useRef
             </h1>
             <br />
 

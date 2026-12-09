@@ -47,14 +47,14 @@ export const AppUseMemo = () => {
         '%c--------- 1.Розуміння принципу роботи useMemo --------- ',
         'color: #D33F49',
     );
-        const [count, setCount] = useState(0);
-        const [name, setName] = useState('Сергій');
-
-        //! Формуємо привітання
-        const greeting = useMemo(() => {
-            console.log('Виконується обчислення greeting');
-            return `Привіт, ${name}!`;
-        }, [name]);
+    const [count, setCount] = useState(0);
+    const [name, setName] = useState('Павло');
+    
+    //! Формуємо привітання з name
+    const greeting = useMemo(() => {
+        console.log('Виконується обчислення greeting');
+        return `Привіт, ${name}!`;
+    }, [name]);
     
     
     // -------------------------------------------------------------------------------
@@ -74,17 +74,28 @@ export const AppUseMemo = () => {
                 <br />
                 <p>Лічильник: {count}</p>
                 <br />
-                <button onClick={() => setCount(prev => prev + 1)}>
+                <button
+                    style={{ backgroundColor: "darkred" }}
+                    onClick={() => setCount(prev => prev + 1)}
+                >
                     Збільшити лічильник
                 </button>
                 <br />
                 <button onClick={() => setName('Михайло')}>
-                    Змінити ім'я 
+                    Змінити ім'я на Михайло
+                </button>
+                <br />
+                <button onClick={() => setName('Владислав')}>
+                    Змінити ім'я на Владислав
+                </button>
+                <br />
+                <button onClick={() => setName('Антон')}>
+                    Змінити ім'я на Антон
                 </button>
                 <br />
             </div>
 
-            
+
             
         </div>
     );
