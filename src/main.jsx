@@ -34,6 +34,7 @@ import {
   AppComplexFormsClass, 
   AppComplexFormsHooks, //! 7.7.Кастомний хук для модалки useToggle
   AppUseRef, //! 7.8.Хук UseRef
+  AppUseMemo //! 7.9.Хук UseMemo
 } from '@/components/App';
 
 
@@ -68,7 +69,9 @@ createRoot(document.getElementById('root')).render(
         {/* <AppComplexFormsClass /> */}
         {/* <AppComplexFormsHooks /> */}
         {/* //! Hooks: useRef */}
-        <AppUseRef />
+        {/* <AppUseRef /> */}
+        {/* //! Hooks: useMemo */}
+        <AppUseMemo />
       </ThemeProvider>
     </BrowserRouter>
   // </StrictMode>

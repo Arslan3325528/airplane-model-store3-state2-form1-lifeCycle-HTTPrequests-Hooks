@@ -42,7 +42,7 @@ export const AppUseRef = () => {
 
     // -------------------------------------------------------------------------------
     console.log(
-        '%c--------- 0.Використання: const myRef = useRef(initialValue --------- ',
+        '%c--------- 0.Використання: const myRef = useRef(initialValue) --------- ',
         'color: #D33F49',
     );
     //todo: 0.Використання: const myRef = useRef(initialValue);
@@ -52,7 +52,7 @@ export const AppUseRef = () => {
     console.log("myRef:", myRef); //! myRef: {current: 0}
     console.log("1-myRef.current:", myRef.current); //! myRef.current: 0
 
-    //todo: Ьщжна змінити значення властивості 'current' на інше:
+    //todo: Можна змінити значення властивості 'current' на інше:
     myRef.current = 19;
     console.log("2-myRef.current:", myRef.current); //! myRef.current: 19
 
