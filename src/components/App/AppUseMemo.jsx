@@ -3,8 +3,8 @@ import { useState, useEffect, useRef, useMemo } from "react";
 //? Хук useMemo призначений для кешування
 //? мемоізації) результатів обчислень між рендерами компонента.
 
-//? Його основне завдання — не виконувати повторно 
-//? складних обчислень, якщо дані, 
+//? Його основне завдання — не виконувати повторно
+//? складних обчислень, якщо дані,
 //? від яких залежить результат, не змінилися.
 
 
@@ -14,6 +14,13 @@ import { useState, useEffect, useRef, useMemo } from "react";
 //?    3. Зберігання ідентифікаторів таймерів(setInterval, setTimeout).
 //?    4. Зберігання попереднього значення state або props.
 
+//todo: Для 2.1.(2.2.)Приклад складних обчислень
+const products = [
+    { id: 1, name: '✈️F4U Corsair', price: 1800 },
+    { id: 2, name: '✈️P-51 Mustang', price: 2500 },
+    { id: 3, name: '✈️Spitfire', price: 1500 },
+    { id: 4, name: '✈️Bf 109', price: 2200 }
+];
 
 
 export const AppUseMemo = () => {
@@ -29,12 +36,12 @@ export const AppUseMemo = () => {
     );
     //todo: У useMemo два аргументи:
     //todo:     1. Функція, у якій виконується обчислення.
-    //todo:     2. Масив залежностей, яких залежить результат обчислення.
+    //todo:     2. Масив залежностей, від яких залежить результат обчислення.
     // const cachedValue = useMemo(() => {
     //     return someCalculation();
     // }, [dependencies]);
-    //todo:   () => { ... } - функція, результат виконання якої потрібно кешувати.
-    //todo:   return - повертає результат обчислення.
+    //todo:  () => { ... } - функція, результат виконання якої потрібно кешувати.
+    //todo:  return - повертає результат обчислення.
     //todo:  [dependencies] – масив залежностей, які React відстежує.
 
     //! React порівнює кожну залежність із попереднім рендером за допомогою Object.is.
@@ -49,15 +56,59 @@ export const AppUseMemo = () => {
     );
     const [count, setCount] = useState(0);
     const [name, setName] = useState('Павло');
-    
+
     //! Формуємо привітання з name
     const greeting = useMemo(() => {
-        console.log('Виконується обчислення greeting');
+        console.log('🔄Виконується обчислення greeting');
         return `Привіт, ${name}!`;
     }, [name]);
-    
-    
+
+    console.log("👤greeting:", greeting);
+
+
     // -------------------------------------------------------------------------------
+    console.log(
+        '%c--------- 2.1.Приклад складних обчислень (❌без useMemo) --------- ',
+        'color: #D33F49',
+    );
+    const [maxPrice21, setMaxPrice21] = useState(2000);
+    const [count21, setCount21] = useState(0);
+
+    //! Фільтруємо товари за ціною
+    //todo: При кожному рендері компонент виконується filter().
+    //todo:     1. Перший рендер – фільтрація виконується.
+    //todo:     2. Змінили maxPrice – фільтрація виконується.
+    //todo:     3. Збільшили count – фільтрація знову виконується.
+    //todo:     4. Ще раз збільшили count – фільтрація знову виконується.
+    const filteredProducts21 = products.filter(product => {
+        console.log('🔢Виконується фільтрація товарів (❌без useMemo)');
+        return product.price <= maxPrice21;
+    });
+
+
+    // -------------------------------------------------------------------------------
+    console.log(
+        '%c--------- 2.2.Приклад складних обчислень (✅з useMemo) --------- ',
+        'color: #D33F49',
+    );
+    const [maxPrice22, setMaxPrice22] = useState(2000);
+    const [count22, setCount22] = useState(0);
+
+    //! Фільтруємо товари за ціною
+    //todo: При кожному рендері компонент виконується filter().
+    //todo:     1. Перший рендер – фільтрація виконується.
+    //todo:     2. Змінили maxPrice – фільтрація виконується.
+    //todo:     3. Збільшили count – фільтрація знову виконується.
+    //todo:     4. Ще раз збільшили count – фільтрація знову виконується.
+    //! Мемоізуємо результат фільтрації товарів
+    const filteredProducts22 = useMemo(() => {
+        console.log('🔢🔢Виконується фільтрація товарів (✅з useMemo)');
+        return products.filter(product =>
+            product.price <= maxPrice22
+        );
+    }, [maxPrice22]);
+
+
 
     return (
         <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto" }}>
@@ -66,10 +117,11 @@ export const AppUseMemo = () => {
                 Вивчаємо хук useMemo
             </h1>
             <br />
+            
 
             {/* //todo: 1.Розуміння принципу роботи useMemo */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
-                <br />
+                <p style={{ color: "darkred" }}>1.Розуміння принципу роботи useMemo</p>
                 <h2>{greeting}</h2>
                 <br />
                 <p>Лічильник: {count}</p>
@@ -94,9 +146,89 @@ export const AppUseMemo = () => {
                 </button>
                 <br />
             </div>
+            
 
+            {/* //todo: 2.1.Приклад складних обчислень (❌без useMemo) */}
+            <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                <p style={{ color: "darkred" }}>2.1.Приклад складних обчислень (❌без useMemo)</p>
+                <h2>Список моделей літаків</h2>
+                <p>Максимальна ціна: {maxPrice21}</p>
+                <br />
+                <button onClick={() => setMaxPrice21(1500)}>
+                    До 1500
+                </button>
+                <br />
+                <button onClick={() => setMaxPrice21(2000)}>
+                    До 2000
+                </button>
+                <br />
+                <button onClick={() => setMaxPrice21(2500)}>
+                    До 2500
+                </button>
+                <br />
+
+                <h3>Відфільтрований список літаків:</h3>
+                {filteredProducts21.map(product => (
+                    <p key={product.id}>
+                        {product.name} — {product.price}
+                    </p>
+                ))}
+                <br />
+
+                <div style={{ height: 1, outline: "auto" }}></div>
+                <br />
+                <p>Лічильник: {count21}</p>
+                <br />
+                <button onClick={() => setCount21(prev => prev + 1)}>
+                    Збільшити лічильник
+                </button>
+                <br />
+                <div style={{ height: 1, outline: "auto" }}></div>
+                <br />
+            </div>
 
             
+            {/* //todo: 2.2.Приклад складних обчислень (✅з useMemo) */}
+            <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                <p style={{ color: "darkred" }}>2.2.Приклад складних обчислень (✅з useMemo)</p>
+                <h2>Список моделей літаків</h2>
+                <p>Максимальна ціна: {maxPrice22}</p>
+                <br />
+                <button onClick={() => setMaxPrice22(1500)}>
+                    До 1500
+                </button>
+                <br />
+                <button onClick={() => setMaxPrice22(2000)}>
+                    До 2000
+                </button>
+                <br />
+                <button onClick={() => setMaxPrice22(2500)}>
+                    До 2500
+                </button>
+                <br />
+
+                <h3>Відфільтрований список літаків:</h3>
+                {filteredProducts22.map(product => (
+                    <p key={product.id}>
+                        {product.name} — {product.price}
+                    </p>
+                ))}
+                <br />
+
+                <div style={{ height: 1, outline: "auto" }}></div>
+                <br />
+                <p>Лічильник: {count22}</p>
+                <br />
+                <button onClick={() => setCount22(prev => prev + 1)}>
+                    Збільшити лічильник
+                </button>
+                <br />
+                <div style={{ height: 1, outline: "auto" }}></div>
+                <br />
+            </div>
+
+
+
         </div>
     );
 };
