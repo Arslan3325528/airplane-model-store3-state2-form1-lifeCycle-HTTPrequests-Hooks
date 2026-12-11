@@ -18,8 +18,7 @@ export class ScaleSelection extends Component {
   componentDidUpdate(prevProps, prevState) {
     if (prevProps.modelScale !== this.props.modelScale) {
       this.setState({
-        modelScale:
-          this.props.modelScale
+        modelScale: this.props.modelScale
       });
     };
   };
