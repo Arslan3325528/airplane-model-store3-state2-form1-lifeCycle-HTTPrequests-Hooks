@@ -1,0 +1,54 @@
+.comparisonBox {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.comparisonTitle {
+    margin-bottom: 12px;
+    text-align: center;
+    color: darkred;
+}
+
+.comparisonDescription {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.comparisonTable {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    text-align: left;
+}
+
+.comparisonTable th,
+.comparisonTable td {
+    border: 1px solid #999;
+    padding: 12px;
+    vertical-align: middle;
+    line-height: 1.5;
+}
+
+.comparisonTable th {
+    background-color: #dceaf5;
+    text-align: center;
+    font-weight: 700;
+}
+
+.comparisonTable td:first-child {
+    background-color: #f0f6fa;
+}
+
+.comparisonTable td:last-child {
+    background-color: #f8f8f8;
+}
+
+@media (max-width: 600px) {
+
+    .comparisonTable th,
+    .comparisonTable td {
+        padding: 8px;
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+}

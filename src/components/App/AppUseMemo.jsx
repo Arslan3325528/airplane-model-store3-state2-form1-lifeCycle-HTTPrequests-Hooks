@@ -1,5 +1,8 @@
 import { useState, useEffect, useRef, useMemo } from "react";
 
+import css from "./AppUseMemo.module.css";
+
+
 //? Хук useMemo призначений для кешування
 //? мемоізації) результатів обчислень між рендерами компонента.
 
@@ -112,15 +115,14 @@ export const AppUseMemo = () => {
     return (
         <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto" }}>
             <h1 style={{ color: "darkgrey", textAlign: "center" }} >
-                <p style={{ color: "darkred" }}></p>
                 Вивчаємо хук useMemo
             </h1>
             <br />
-            
+
 
             {/* //todo: 1.Розуміння принципу роботи useMemo */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
-                <p style={{ color: "darkred" }}>1.Розуміння принципу роботи useMemo</p>
+                <h3 className={css.comparisonTitle}>1.Розуміння принципу роботи useMemo</h3>
                 <h2>{greeting}</h2>
                 <br />
                 <p>Лічильник: {count}</p>
@@ -145,11 +147,12 @@ export const AppUseMemo = () => {
                 </button>
                 <br />
             </div>
-            
+
 
             {/* //todo: 2.1.Приклад складних обчислень (❌без useMemo) */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
-                <p style={{ color: "darkred" }}>2.1.Приклад складних обчислень (❌без useMemo)</p>
+                <h3 className={css.comparisonTitle}>2.1.Приклад складних обчислень (❌без useMemo)</h3>
+                
                 <h2>Список моделей літаків</h2>
                 <p>Максимальна ціна: {maxPrice21}</p>
                 <br />
@@ -186,10 +189,11 @@ export const AppUseMemo = () => {
                 <br />
             </div>
 
-            
+
             {/* //todo: 2.2.Приклад складних обчислень (✅з useMemo) */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
-                <p style={{ color: "darkred" }}>2.2.Приклад складних обчислень (✅з useMemo)</p>
+                <h3 className={css.comparisonTitle}>2.2.Приклад складних обчислень (✅з useMemo)</h3>
+
                 <h2>Список моделей літаків</h2>
                 <p>Максимальна ціна: {maxPrice22}</p>
                 <br />
@@ -227,7 +231,46 @@ export const AppUseMemo = () => {
             </div>
 
 
+            {/* //todo: 3.Чим useMemo відрізняється від useEffect? */}
+            <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                <div className={css.comparisonBox}>
+                    <h3 className={css.comparisonTitle}>3.Чим useMemo відрізняється від useEffect?</h3>
+                    
+                    <p className={css.comparisonDescription}>
+                        Це дуже важливе питання, оскільки обидва хуки приймають
+                        функцію та масив залежностей, але виконують зовсім різні завдання.
+                    </p>
+                    
+                    <table className={css.comparisonTable}>
+                        <thead>
+                            <tr>
+                                <th>useMemo</th>
+                                <th>useEffect</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Кешує результат обчислення</td>
+                                <td>Виконує побічні ефекти</td>
+                            </tr>
+                            <tr>
+                                <td>Повертає збережене значення</td>
+                                <td>Не повертає результат для використання в JSX</td>
+                            </tr>
+                            <tr>
+                                <td>Обчислює значення під час рендерингу</td>
+                                <td>Запускає ефект після commit (фіксації змін у DOM)</td>
+                            </tr>
+                            <tr>
+                                <td>Використовується для оптимізації обчислень</td>
+                                <td>Використовується для синхронізації із зовнішніми системами</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
 
+                <br />
+            </div>
         </div>
     );
 };
