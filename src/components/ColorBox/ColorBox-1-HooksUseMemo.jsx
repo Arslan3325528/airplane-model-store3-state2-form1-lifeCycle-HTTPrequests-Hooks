@@ -10,6 +10,7 @@ export function ColorBox1HooksUseMemo({ colorBoxes }) {
 
     //! Формуємо та оновлюємо масив обраних елементів(кольорів) з useMemo
     const selectedColors = useMemo(() => {
+        //todo: var.1
         return selectedButtonsIdx.flatMap(item =>
             colorBoxes.filter((el, idx) => idx === item)
         );
