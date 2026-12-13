@@ -7,7 +7,7 @@ import {
     useContext
 } from "react";
 
-import { UserContext} from '@/components/Context/UserContext.jsx';
+import { UserContext1 } from '@/components/Context/UserContext1.jsx';
 import { Header } from '@/components/Context/Header.jsx';
 
 import css from "./AppUseContext.module.css";
@@ -81,31 +81,35 @@ export const AppUseContext = () => {
 
 
     return (
-        <UserContext.Provider value={user}>
-            <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto" }}>
-                <h1 style={{ color: "darkgrey", textAlign: "center" }} >
-                    Вивчаємо хук useContext
-                </h1>
+        <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto" }}>
+            <h1 style={{ color: "darkgrey", textAlign: "center" }} >
+                Вивчаємо хук useContext
+            </h1>
+            <br />
+
+
+            {/* //todo: 1.Розуміння принципу роботи useMemo */}
+            <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                <h3 className={css.blockTitle}>1.Розуміння принципу роботи useContext</h3>
                 <br />
-
-
-                {/* //todo: 1.Розуміння принципу роботи useMemo */}
-                <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
-                    <h3 className={css.blockTitle}>1.Розуміння принципу роботи useContext</h3>
-
-                    <br />
-                </div>
-
-                { }
-                <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
-                    <h3 className={css.blockTitle}>2.З чого складається Context API? </h3>
-                    <Header />
-                    <br />
-                </div>
-
-
-
             </div>
-        </UserContext.Provider >
+
+
+            {/* //todo: 2.З чого складається Context API? */}
+            <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                <h3 className={css.blockTitle}>2.З чого складається Context API? </h3>
+                {/* //! Крок 2. Надаємо дані через Provider
+                //! Ми обертаємо Header у UserContext1.Provider.
+                //! Властивість value містить дані, 
+                //! які стануть доступними всім вкладеним компонентам.
+                //! Тепер будь-який компонент усередині цього Provider може отримати об'єкт користувача user. */}
+                <UserContext1.Provider value={user}>
+                    <Header />
+                </UserContext1.Provider >
+                <br />
+            </div>
+
+
+        </div>
     );
 };
