@@ -7,6 +7,9 @@ import {
     useContext
 } from "react";
 
+import { UserContext} from '@/components/Context/UserContext.jsx';
+import { Header } from '@/components/Context/Header.jsx';
+
 import css from "./AppUseContext.module.css";
 
 
@@ -62,27 +65,47 @@ export const AppUseContext = () => {
     //? useContext дозволяє уникнути цієї проблеми.
 
 
+    // -------------------------------------------------------------------------------
+    console.log(
+        '%c--------- 2.З чого складається Context API? --------- ',
+        'color: #D33F49',
+    );
+    //? Для роботи з контекстом зазвичай використовуються три основні інструменти:
+    //?    createContext() --- Створює об'єкт контексту
+    //?    Context.Provider --- Надає дані вкладеним компонентам
+    //?    useContext() --- Дозволяє отримати дані з контексту
+
+    //? Схематично це виглядає так:
 
     // -------------------------------------------------------------------------------
 
 
     return (
-        <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto" }}>
-            <h1 style={{ color: "darkgrey", textAlign: "center" }} >
-                Вивчаємо хук useContext
-            </h1>
-            <br />
-
-
-            {/* //todo: 1.Розуміння принципу роботи useMemo */}
-            <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
-                <h3 className={css.blockTitle}>1.Розуміння принципу роботи useContext</h3>
-
+        <UserContext.Provider value={user}>
+            <div style={{ maxWidth: "50%", display: "grid", margin: "0 auto" }}>
+                <h1 style={{ color: "darkgrey", textAlign: "center" }} >
+                    Вивчаємо хук useContext
+                </h1>
                 <br />
+
+
+                {/* //todo: 1.Розуміння принципу роботи useMemo */}
+                <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                    <h3 className={css.blockTitle}>1.Розуміння принципу роботи useContext</h3>
+
+                    <br />
+                </div>
+
+                { }
+                <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                    <h3 className={css.blockTitle}>2.З чого складається Context API? </h3>
+                    <Header />
+                    <br />
+                </div>
+
+
+
             </div>
-
-
-
-        </div>
+        </UserContext.Provider >
     );
 };

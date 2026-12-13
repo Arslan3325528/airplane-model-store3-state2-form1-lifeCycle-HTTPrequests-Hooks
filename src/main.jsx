@@ -70,11 +70,11 @@ createRoot(document.getElementById('root')).render(
         {/* <AppComplexFormsClass /> */}
         {/* <AppComplexFormsHooks /> */}
         {/* //! Hooks: useRef */}
-        {/* <AppUseRef /> */}
+        <AppUseRef />
         {/* //! Hooks: useMemo */}
         {/* <AppUseMemo /> */}
         {/* //! Hooks: useContext */}
-        <AppUseContext />
+        {/* <AppUseContext /> */}
       </ThemeProvider>
     </BrowserRouter>
   // </StrictMode>
