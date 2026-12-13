@@ -1,0 +1,17 @@
+.blockBox {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.blockTitle {
+    margin-bottom: 12px;
+    text-align: center;
+    color: darkred;
+}
+
+.blockDescription {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+
