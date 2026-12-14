@@ -8,7 +8,9 @@ import {
 } from "react";
 
 import { UserContext1 } from '@/components/Context/UserContext1.jsx';
+import { UserContext2 } from '@/components/Context/UserContext2.jsx';
 import { Header } from '@/components/Context/Header.jsx';
+import { UserInfo } from '@/components/Context/UserInfo.jsx';
 
 import css from "./AppUseContext.module.css";
 
@@ -45,7 +47,7 @@ export const AppUseContext = () => {
 
     //? Припустимо, у компоненті App зберігається інформація про користувача:
     const user = {
-        name: "Александр",
+        name: "Александр-1",
         age: 30
     };
 
@@ -75,7 +77,7 @@ export const AppUseContext = () => {
     //?    Context.Provider --- Надає дані вкладеним компонентам
     //?    useContext() --- Дозволяє отримати дані з контексту
 
-    //? Схематично це виглядає так:
+    //? Схематично це виглядає так: "@/components/Context/ReactContextFlowDiagram.png"
 
 
     // -------------------------------------------------------------------------------
@@ -89,6 +91,26 @@ export const AppUseContext = () => {
     //? Context сам по собі не є сховищем стану і не надає функції зміни даних.
     //? Зазвичай Context використовують разом з useState або useReducer. 
     //? У контекст передають і стан, і функції його зміни.
+    const [user2, setUser2] = useState({
+        name: "Александр-2",
+        isLoggedIn: true
+    });
+
+    //! Функція виходу з акаунта
+    const handleLogout = () => {
+        setUser2({
+            name: "",
+            isLoggedIn: false
+        });
+    };
+
+    //! Функція виходу з акаунта
+    const handleLogIn = () => {
+        setUser2({
+            name: "Александр-2",
+            isLoggedIn: true
+        });
+    };
 
     
     // -------------------------------------------------------------------------------
@@ -117,6 +139,10 @@ export const AppUseContext = () => {
                 //! Властивість value містить дані, 
                 //! які стануть доступними всім вкладеним компонентам.
                 //! Тепер будь-який компонент усередині цього Provider може отримати об'єкт користувача user. */}
+                <img
+                    src="/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/ReactContextFlowDiagram.png"
+                    alt="React context flow diagram"
+                />
                 <UserContext1.Provider value={user}>
                     <Header />
                 </UserContext1.Provider >
@@ -127,7 +153,10 @@ export const AppUseContext = () => {
             {/* //todo: 3.Як оновлювати дані через Context? */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <h3 className={css.blockTitle}>3.Як оновлювати дані через Context?</h3>
-                
+                <UserContext2.Provider value={{ user2, handleLogout, handleLogIn }}>
+                    {/* <Header /> */}
+                    <UserInfo />
+                </UserContext2.Provider>
                 <br />
             </div>
 
