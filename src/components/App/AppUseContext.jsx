@@ -77,6 +77,12 @@ export const AppUseContext = () => {
     //?    Context.Provider --- Надає дані вкладеним компонентам
     //?    useContext() --- Дозволяє отримати дані з контексту
 
+    //! 1. App --- Створює та надає дані
+    //! 2. UserContext.Provider --- value = user
+    //! 3. UserContext.Provider --- Робити дані доступними для дочірніх компонентів
+    //! 4. Header --- Дочірній компонент
+    //! 5. UserName --- Отримує дані за допомогою useContext(UserContext)
+
     //? Схематично це виглядає так: "@/components/Context/ReactContextFlowDiagram.png"
 
 
