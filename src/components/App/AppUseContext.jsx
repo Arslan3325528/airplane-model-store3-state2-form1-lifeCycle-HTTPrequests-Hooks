@@ -118,7 +118,7 @@ export const AppUseContext = () => {
         });
     };
 
-    
+
     // -------------------------------------------------------------------------------
 
 
@@ -140,15 +140,16 @@ export const AppUseContext = () => {
             {/* //todo: 2.З чого складається Context API? */}
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <h3 className={css.blockTitle}>2.З чого складається Context API?</h3>
+                <img
+                    src="/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/ReactContextFlowDiagram.png"
+                    alt="React context flow diagram"
+                />
+                <br />
                 {/* //! Крок 2. Надаємо дані через Provider
                 //! Ми обертаємо Header у UserContext1.Provider.
                 //! Властивість value містить дані, 
                 //! які стануть доступними всім вкладеним компонентам.
                 //! Тепер будь-який компонент усередині цього Provider може отримати об'єкт користувача user. */}
-                <img
-                    src="/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/ReactContextFlowDiagram.png"
-                    alt="React context flow diagram"
-                />
                 <UserContext1.Provider value={user}>
                     <Header />
                 </UserContext1.Provider >
