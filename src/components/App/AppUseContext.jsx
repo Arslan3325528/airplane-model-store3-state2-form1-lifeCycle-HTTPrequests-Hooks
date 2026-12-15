@@ -11,6 +11,8 @@ import { UserContext1 } from '@/components/Context/UserContext1.jsx';
 import { UserContext2 } from '@/components/Context/UserContext2.jsx';
 import { Header } from '@/components/Context/Header.jsx';
 import { UserInfo } from '@/components/Context/UserInfo.jsx';
+import { ThemeContext } from '@/components/Context/ThemeContext';
+import { Header1 } from '@/components/Context/Header1.jsx';
 
 import css from "./AppUseContext.module.css";
 
@@ -120,6 +122,22 @@ export const AppUseContext = () => {
 
 
     // -------------------------------------------------------------------------------
+    console.log(
+        '%c--------- 4.Перемикання теми оформлення сайту --------- ',
+        'color: #D33F49',
+    );
+    //?
+    const [theme, setTheme] = useState('light');
+
+    //! Змінюємо тему оформлення
+    const toggleTheme = () => {
+        setTheme(prevTheme =>
+            prevTheme === 'light' ? 'dark' : 'light'
+        );
+    };
+
+
+    // -------------------------------------------------------------------------------
 
 
     return (
@@ -164,6 +182,20 @@ export const AppUseContext = () => {
                     {/* <Header /> */}
                     <UserInfo />
                 </UserContext2.Provider>
+                <br />
+            </div>
+
+
+            {/* //todo: 4.Перемикання теми оформлення сайту */}
+            <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                <h3 className={css.blockTitle}>4.Перемикання теми оформлення сайту</h3>
+                <ThemeContext.Provider value={{ theme, toggleTheme }}>
+                    <div className={`app ${theme}`}>
+                        <Header1 />
+                        {/* <Main /> */}
+                        {/* <Footer /> */}
+                    </div>
+                </ThemeContext.Provider>
                 <br />
             </div>
 
