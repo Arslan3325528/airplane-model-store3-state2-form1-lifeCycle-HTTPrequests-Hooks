@@ -127,12 +127,13 @@ export const AppUseContext = () => {
         'color: #D33F49',
     );
     //?
-    const [theme, setTheme] = useState('light');
+    const [theme, setTheme] = useState('lightgray');
 
     //! Змінюємо тему оформлення
     const toggleTheme = () => {
         setTheme(prevTheme =>
-            prevTheme === 'light' ? 'dark' : 'light'
+            // prevTheme === 'light' ? 'dark' : 'light'
+            prevTheme === 'lightgray' ? 'black' : 'lightgray'
         );
     };
 
@@ -190,7 +191,14 @@ export const AppUseContext = () => {
             <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
                 <h3 className={css.blockTitle}>4.Перемикання теми оформлення сайту</h3>
                 <ThemeContext.Provider value={{ theme, toggleTheme }}>
-                    <div className={`app ${theme}`}>
+                    <div
+                        className={`app ${theme}`}
+                        style={{
+                            backgroundColor: theme, 
+                            color: "gray",
+                            
+                        }}
+                    >
                         <Header1 />
                         {/* <Main /> */}
                         {/* <Footer /> */}

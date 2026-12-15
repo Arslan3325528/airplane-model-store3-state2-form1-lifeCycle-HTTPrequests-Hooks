@@ -6,7 +6,7 @@ export function ThemeButton() {
     const { theme, toggleTheme } = useContext(ThemeContext);
     return (
         <button onClick={toggleTheme}>
-            {theme === 'light'
+            {theme === 'lightgray'
                 ? '🌙 Включити темну тему'
                 : '☀️ Увімкнути світлу тему'
             }
