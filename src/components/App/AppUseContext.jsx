@@ -192,11 +192,11 @@ export const AppUseContext = () => {
                 <h3 className={css.blockTitle}>4.Перемикання теми оформлення сайту</h3>
                 <ThemeContext.Provider value={{ theme, toggleTheme }}>
                     <div
-                        className={`app ${theme}`}
                         style={{
                             backgroundColor: theme, 
-                            color: "gray",
-                            
+                            color: theme === 'lightgray'
+                                ? 'black'
+                                : 'white'
                         }}
                     >
                         <Header1 />
