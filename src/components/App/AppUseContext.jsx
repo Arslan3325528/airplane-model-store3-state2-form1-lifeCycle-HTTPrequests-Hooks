@@ -126,7 +126,6 @@ export const AppUseContext = () => {
         '%c--------- 4.Перемикання теми оформлення сайту --------- ',
         'color: #D33F49',
     );
-    //?
     const [theme, setTheme] = useState('lightgray');
 
     //! Змінюємо тему оформлення
@@ -136,6 +135,19 @@ export const AppUseContext = () => {
             prevTheme === 'lightgray' ? 'black' : 'lightgray'
         );
     };
+
+    //! ВАЖЛИВО:
+    //! Зміна Context викликає повторний рендер споживачів.
+    //! Якщо theme зміниться з 'lightgray' на 'black', 
+    //! компоненти, які використовують ThemeContext, 
+    //! отримають нове значення та будуть оновлені.
+
+
+    console.log(
+        '%c---------  5.Якщо Provider вкладені один в одного, використовується найближчий --------- ',
+        'color: #D33F49',
+    );
+
 
 
     // -------------------------------------------------------------------------------
@@ -193,7 +205,7 @@ export const AppUseContext = () => {
                 <ThemeContext.Provider value={{ theme, toggleTheme }}>
                     <div
                         style={{
-                            backgroundColor: theme, 
+                            backgroundColor: theme,
                             color: theme === 'lightgray'
                                 ? 'black'
                                 : 'white'
@@ -204,6 +216,19 @@ export const AppUseContext = () => {
                         {/* <Footer /> */}
                     </div>
                 </ThemeContext.Provider>
+                <br />
+            </div>
+
+
+            {/* //todo: 5.Якщо Provider вкладені один в одного, використовується найближчий */}
+            <div style={{ width: "100%", display: "grid", margin: "0 auto" }}>
+                <h3 className={css.blockTitle}>5.Якщо Provider вкладені один в одного, використовується найближчий</h3>
+                <UserContext1.Provider value={{name: "Сергій", age: 25}}>
+                    <Header />
+                    <UserContext1.Provider value={{ name: "Петро", age: 21 }}>
+                        <Header />
+                    </UserContext1.Provider >
+                </UserContext1.Provider >
                 <br />
             </div>
 
