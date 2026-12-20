@@ -53,8 +53,8 @@ export const AppUseContext = () => {
         age: 30
     };
 
-    //? А отримати ім'я користувача потрібно у UserName.
-    //? Без Context довелося б передавати user через усі проміжні компоненти:
+    //todo: А отримати ім'я користувача потрібно у UserName.
+    //todo: Без Context довелося б передавати user через усі проміжні компоненти:
     //!  <App user={user}>
     //      <Header user={user}>
     //          <Navigation user={user}>
@@ -83,7 +83,18 @@ export const AppUseContext = () => {
     //! 2. UserContext.Provider --- value = user
     //! 3. UserContext.Provider --- Робити дані доступними для дочірніх компонентів
     //! 4. Header --- Дочірній компонент
-    //! 5. UserName --- Отримує дані за допомогою useContext(UserContext)
+    //! 5. UserName --- Отримує дані за допомогою useContext(UserContext1)
+
+    //todo: Структура компонентів така:
+    //  <App>
+    //!      <UserContext1.Provider value={user}>
+    //          <Header>
+    //              <UserMenu>
+    //*                 <UserName /> - отримує дані за допомогою useContext(UserContext1)
+    //              </UserMenu>
+    //          </Header>
+    //      </UserContext1.Provider >
+    //  </App>
 
     //? Схематично це виглядає так: "@/components/Context/ReactContextFlowDiagram.png"
 
