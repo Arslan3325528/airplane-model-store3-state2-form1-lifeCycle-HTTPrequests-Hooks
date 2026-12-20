@@ -153,12 +153,55 @@ export const AppUseContext = () => {
     //! компоненти, які використовують ThemeContext, 
     //! отримають нове значення та будуть оновлені.
 
-
+    // -------------------------------------------------------------------------------
     console.log(
         '%c---------  5.Якщо Provider вкладені один в одного, використовується найближчий --------- ',
         'color: #D33F49',
     );
 
+
+    // -------------------------------------------------------------------------------
+    console.log(
+        '%c---------  6.Використання кількох контекстів --------- ',
+        'color: #D33F49',
+    );
+    //! Можна обернути програму кількома Provider:
+    // <UserContext.Provider value={userContextValue}>
+    //     <ThemeContext.Provider value={themeContextValue}>
+    //         <CartContext.Provider value={cartContextValue}>
+    //             <App />
+    //         </CartContext.Provider>
+    //     </ThemeContext.Provider>
+    // </UserContext.Provider>
+
+    //! А в конкретному компоненті отримувати лише необхідні дані:
+    // import { useContext } from 'react';
+    // import { UserContext } from './UserContext';
+    // import { CartContext } from './CartContext';
+
+    // export function Header() {
+    //     const { user } = useContext(UserContext);
+    //     const { cart } = useContext(CartContext);
+
+    //     return (
+    //         <header>
+    //             <p>Пользователь: {user.name}</p>
+    //             <p>Товаров в корзине: {cart.length}</p>
+    //         </header>
+    //     );
+    // };
+
+
+    // -------------------------------------------------------------------------------
+    console.log(
+        '%c---------  7.Де краще використовувати useContext? --------- ',
+        'color: #D33F49',
+    );
+    //!   Авторизація --- Користувач, статус авторизації, функція виходу
+    //!   Тема оформлення --- light / dark, функція перемикання
+    //!   Кошик інтернет-магазину --- Товари, кількість, функції додавання та видалення
+    //!   Мова програми --- Поточна мова, функція перемикання
+    //!   Установки програми --- Загальні налаштування доступні для різних компонентів
 
 
     // -------------------------------------------------------------------------------
@@ -243,7 +286,7 @@ export const AppUseContext = () => {
                 <br />
             </div>
 
-
+            
         </div>
     );
 };
