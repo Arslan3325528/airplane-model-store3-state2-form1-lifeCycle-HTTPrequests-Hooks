@@ -9,7 +9,10 @@
 }
 
 .bgTitleBox {
-    height: 400px;
+    /* height: 400px; */
+    height: max-content;
+    /* padding-top: 10px; */
+    padding-bottom: 36px;
     background: #100d0d;
     background-image: url(/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/all-7-bg-comp-3.jpg);
     background-position: left 50px;
