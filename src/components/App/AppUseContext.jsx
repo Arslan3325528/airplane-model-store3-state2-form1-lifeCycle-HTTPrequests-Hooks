@@ -80,8 +80,8 @@ export const AppUseContext = () => {
     //?    useContext() --- Дозволяє отримати дані з контексту
 
     //! 1. App --- Створює та надає дані
-    //! 2. UserContext.Provider --- value = user
-    //! 3. UserContext.Provider --- Робити дані доступними для дочірніх компонентів
+    //! 2. UserContext1.Provider --- Приймає дані: value={user}
+    //! 3. UserContext1.Provider --- Робить дані доступними для дочірніх компонентів
     //! 4. Header --- Дочірній компонент
     //! 5. UserName --- Отримує дані за допомогою useContext(UserContext1)
 
