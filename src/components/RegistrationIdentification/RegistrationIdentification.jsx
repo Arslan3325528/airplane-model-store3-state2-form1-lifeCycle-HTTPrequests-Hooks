@@ -21,7 +21,9 @@ export function RegistrationIdentification({
   if (isLoadedAircraftsJSON) {
     return (
       <div className={css.boxRegistrationIdentification}>
-        <h2 className={`${css.titleRegistrationIdentification} ${css.titleReminderRegistrationIdentification}`}>
+        <h2
+          style={{ color: "red" }}
+          className={`${css.titleRegistrationIdentification} ${css.titleReminderRegistrationIdentification}`}>
           <i>Базу даних ЛА завантажено з резервного JSON-файла 📂</i>
         </h2>
       </div>
