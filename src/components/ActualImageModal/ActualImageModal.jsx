@@ -1,9 +1,7 @@
-import React, { Component } from "react";
+import React, { useState, useMemo } from "react";
 import css from "./ActualImageModal.module.css";
 
 //? Бібліотека для модальних вікон: Yet Another React Lightbox
-//❌ npm install yet-another-react-lightbox - ❌так може не працювати
-//✅ npm install yet-another-react-lightbox --legacy-peer-deps
 import Lightbox from "yet-another-react-lightbox";
 import "yet-another-react-lightbox/styles.css";
 
@@ -21,41 +19,59 @@ import Thumbnails from "yet-another-react-lightbox/plugins/thumbnails";
 import "yet-another-react-lightbox/plugins/thumbnails.css";
 
 
-export class ActualImageModal extends Component {
-  state = {
-    open: false,
-    index: 0
+export function ActualImageModal({
+  images,
+  imagesFull,
+  nameBrief,
+  nameFull,
+  description,
+  templateImage
+}) {
+  //! Стан модального вікна
+  const [open, setOpen] = useState(false);
+
+  //! Індекс активного зображення
+  const [index, setIndex] = useState(0);
+
+  //! Відкриття Lightbox на на обраному зображенні
+  const openLightbox = (i) => {
+    setIndex(i);
+    setOpen(true);
   };
 
-  openLightbox = (i) => {
-    this.setState({
-      open: true,
-      index: i
-    });
+  //! Закриття Lightbox
+  const closeLightbox = () => {
+    setOpen(false);
   };
 
-  closeLightbox = () => {
-    this.setState({
-      open: false
-    });
-  };
+  //! Перевіряємо, чи модель відсутня (true, якщо немає в наявності)
+  const isOutOfStock = images[0] === templateImage;
 
-  render() {
-    const { images, imagesFull, nameBrief, nameFull, description, templateImage } = this.props;
-    const { open, index } = this.state;
+  //! Формуємо масив зображень для Lightbox
+  const slides = useMemo(() => {
 
-    //! Масив об'єктів зображень для Lightbox
-    if (imagesFull.length === 0) imagesFull.push(...images); //! якщо немає imagesFull
-    if (imagesFull[0] === templateImage) imagesFull.length = 0; //! якщо немає в наявності
-    // const slides = images.map((src) => ({ src }));
-    // const slides = imagesFull.map((src) => ({ src }));
-    //? Для плагіна Captions і Share
-    const slides = imagesFull.map((src) => ({
+    //! Якщо imagesFull порожній, використовуємо images
+    const actualImagesFull =
+      imagesFull.length === 0
+        ? images
+        : imagesFull;
+
+    //! Якщо перше зображення є шаблонним, Lightbox не отримує зображень
+    const actualImages =
+      actualImagesFull[0] === templateImage
+        ? []
+        : actualImagesFull;
+
+    return actualImages.map((src) => ({
       src,
       title: nameFull,
       description: description,
-      // share: { url: src, title: nameBrief }, //? для плагіна  Share
-      //! Приклад ретинізації зображень з можливістю автоматичного перемикання роздільної здатності
+      //? Для плагіна Share
+      // share: {
+      //   url: src,
+      //   title: nameBrief
+      // },
+      //! Приклад ретинізації зображень
       // srcSet: [
       //   { src: "/image1x320.jpg", width: 320, height: 213 },
       //   { src: "/image1x640.jpg", width: 640, height: 427 },
@@ -65,86 +81,82 @@ export class ActualImageModal extends Component {
       // ],
     }));
 
-    // console.log("images[0]:", images[0]);
-    return (
-      <div className={css.actualImageBox}>
-        {/*//! Галерея (блок зображень)*/}
-        {images.map((img, i) => (
-          <img
-            key={i} //* також унікальний 
-            src={img}
-            alt={nameBrief}
-            // className={css.actualImage}
-            //! Якщо немає в наявності
-            className={
-              (images[0] === templateImage)
-                ? `${css.actualImage} ${css.outOfStock}`
-                : css.actualImage
-            }
-            // onClick={() => this.openLightbox(i)}
-            onClick={
-              (images[0] === templateImage)
-                ? null
-                : () => this.openLightbox(i)
-            }
-          />
-        ))}
+  }, [images, imagesFull, templateImage, nameFull, description]);
 
-        {/*//! Lightbox */}
-        <Lightbox
-          open={open}
-          close={this.closeLightbox}
-          slides={slides}
-          index={index}
-          //? Додавання популярних плагінів: Fullscreen + Zoom
-          // plugins={[Fullscreen]}
-          // plugins={[Zoom]}
-          // plugins={[Download]}
-          // plugins={[Slideshow]}
-          // plugins={[Counter]}
-            counter={{
-              container: {
-                style: {
-                  top: "6vh",
-                  bottom: "unset",
-                  left: "4vw",
-                  fontSize: "1.25em",
-                  fontWeight: 900,
-                  color: "red",
-                }
-              }
-            }}
-          // plugins={[Captions]}
-            captions={{
-              showToggle: true,
-              descriptionTextAlign: "center",
-              descriptionMaxLines: 3
-          }}
-          // plugins={[Share]}
-          // plugins={[Thumbnails]}
-            thumbnails={{
-              position: "bottom",
-              width: 120,
-              height: 80,
-              border: 1,
-              borderRadius: 4,
-              padding: 4,
-              gap: 16,
-              imageFit: "contain",
-              vignette: true,
-              hidden: false,
-              showToggle: true
-          }}
-        
-        // plugins={[Zoom, Fullscreen]}
-        // plugins={[Fullscreen, Zoom, Download]}
-        // plugins={[Fullscreen, Zoom, Download, Slideshow]}
-        // plugins={[Fullscreen, Zoom, Download, Slideshow, Counter]}
-        // plugins={[Fullscreen, Zoom, Download, Slideshow, Counter, Captions]}
-        // plugins={[Fullscreen, Zoom, Download, Slideshow, Counter, Captions, Share]}
-        plugins={[Fullscreen, Zoom, Download, Slideshow, Counter, Captions, Thumbnails]}
+
+  return (
+    <div className={css.actualImageBox}>
+      {/*//! Галерея (блок зображень)*/}
+      {images.map((img, i) => (
+        <img
+          key={i}
+          src={img}
+          alt={nameBrief}
+          //! Якщо немає в наявності
+          className={
+            isOutOfStock
+              ? `${css.actualImage} ${css.outOfStock}`
+              : css.actualImage
+          }
+          //! Відкриваємо Lightbox тільки за наявності моделі
+          onClick={
+            isOutOfStock
+              ? undefined
+              : () => openLightbox(i)
+          }
         />
-      </div>
-    );
-  };
+      ))}
+
+      {/*//! Lightbox */}
+      <Lightbox
+        open={open}
+        close={closeLightbox}
+        slides={slides}
+        index={index}
+        //? Налаштування лічильника
+        counter={{
+          container: {
+            style: {
+              top: "6vh",
+              bottom: "unset",
+              left: "4vw",
+              fontSize: "1.25em",
+              fontWeight: 900,
+              color: "red",
+            }
+          }
+        }}
+        //? Налаштування підписів
+        captions={{
+          showToggle: true,
+          descriptionTextAlign: "center",
+          descriptionMaxLines: 3
+        }}
+        //? Налаштування мініатюр
+        thumbnails={{
+          position: "bottom",
+          width: 120,
+          height: 80,
+          border: 1,
+          borderRadius: 4,
+          padding: 4,
+          gap: 16,
+          imageFit: "contain",
+          vignette: true,
+          hidden: false,
+          showToggle: true
+        }}
+        //? Підключення плагінів
+        plugins={[
+          Fullscreen,
+          Zoom,
+          Download,
+          Slideshow,
+          Counter,
+          Captions,
+          Thumbnails
+        ]}
+      />
+    </div>
+  );
 };
