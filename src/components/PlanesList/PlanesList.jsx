@@ -24,9 +24,31 @@ export function PlanesList({
     loader, //! ⏳ індикатор завантаження (лоадер)
     error, //! ❌ обробка помилок
 }) {
-    if (error) {
+    if (error && error.message !== "Відсутній зв'язок з сервером «aircrafts-DB»") {
         // return <h2 className={css.invitation}>❌ {error}</h2> //todo: var.1
         return <h2 className={css.invitation}>❌ {error.message}</h2> //todo: var.2
+    };
+
+    //! Підключаємо aircrafts.json якщо Відсутній зв'язок з сервером «aircrafts-DB» 
+    if (error && error.message === "Відсутній зв'язок з сервером «aircrafts-DB»") {
+        return (
+            <>
+                <h2 className={css.invitation}>❌ {error.message}</h2>
+                {/* <h2 className={css.invitation}>📂 Завантажую базу даних ЛА з резервного файла</h2> */}
+                <div className={css.spinnerBox}>
+                    <ThreeDots
+                        height="90"
+                        // width="max-content"
+                        width="628"
+                        radius="19"
+                        color="#d73681"
+                        ariaLabel="three-dots-loading"
+                        visible={true}
+                    />
+                    <h2 className={css.invitation}>Завантажую базу даних ЛА з резервного файла... 📂 <span><PiArrowsClockwiseBold size="91" className={css.iconSpin} /></span></h2>
+                </div>
+            </>
+        )
     } else {
         return (
             <>

@@ -6,7 +6,7 @@ import { ModalRegistrationIdentification } from '@/components/ModalRegistrationI
 import { RegistrationIdentification } from '@/components/RegistrationIdentification/RegistrationIdentification.jsx';
 import { FormChoiceRegistrationOrIdentification } from '@/components/FormChoiceRegistrationOrIdentification/FormChoiceRegistrationOrIdentification.jsx';
 import { FormRegistration } from '@/components/FormRegistration/FormRegistration.jsx';
-import { FormIdentification} from '@/components/FormIdentification/FormIdentification.jsx';
+import { FormIdentification } from '@/components/FormIdentification/FormIdentification.jsx';
 import { ScaleSelection } from '@/components/ScaleSelection/ScaleSelection.jsx';
 import { Filter } from '@/components/Filter/Filter.jsx';
 import { Sorter } from '@/components/Sorter/Sorter.jsx';
@@ -23,6 +23,29 @@ import {
   updateUserInDatabase
 } from "@/services";
 
+//? ------------- 📂 Для завантаження базу даних ЛА з резервного файла /aircrafts.json -------------
+import { delay } from "@/utils"
+import aircraftsJSON from '@/json/aircrafts.json'; //! aircrafts --> з файла aircrafts.json
+
+//! Приклад початкового сортування на ім'я (за полем name.brief)
+aircraftsJSON.sort((a, b) => a.name.brief.localeCompare(b.name.brief));
+
+//! Сортування з перенесенням відсутніх моделей у кінець списку
+// console.log("++++++++++++++++++++++++++++++++++++++++++++++++++++");
+const yesArr = aircraftsJSON.filter(item => item.model.actualImages);
+const noArr = aircraftsJSON.filter(item => !item.model.actualImages);
+// console.log("✅Є наявності", yesArr);
+// console.log("❌Немає в наявності", noArr);
+
+// aircraftsJSON.splice(0, aircraftsJSON.length);
+//? або
+aircraftsJSON.length = 0;
+// console.log("0️⃣aircraftsJSON__Після очищення:", aircraftsJSON);
+
+aircraftsJSON.push(...yesArr, ...noArr);
+// console.log("🆗aircraftsJSON__Після кінцевого сортування:", aircraftsJSON);
+// console.log("++++++++++++++++++++++++++++++++++++++++++++++++++++");
+//? -------------------------------------------------------------------------------------------------
 
 
 //! Компонент-клас
@@ -50,12 +73,13 @@ export class App extends Component {
     isCartButtonDisabled: true,  //! 🔐 тригер блокування кнопки «Кошик»
     loader: false, //! ⏳ індикатор завантаження (лоадер)
     error: null, //! ❌ обробка помилок
+    isLoadedAircraftsJSON: false //! 📂 тригер: якщо завантажено базу даних ЛА з резервного JSON-файла
   };
 
 
   componentDidMount = async () => {
     //todo: Завантаження початкових даних з json-server: aircrafts + users
-    
+
     //* 1. Вмикаємо лоадер перед HTTP-запитами
     this.setState({ loader: true });
 
@@ -65,16 +89,49 @@ export class App extends Component {
     //! State тут НЕ змінюємо.
     //? Робимо два HTTP-запита на json-server: "http://localhost:3000/aircrafts" і "http://localhost:3000/usersAircrafts"
     //? Імпортуємо loadInitialData з "@/services/aircraftsLoadData.js"
-    const { aircrafts, users, error } = await loadInitialData(fetchAircrafts, fetchUsersAircrafts, 3000); 
-    
+    const { aircrafts, users, error } = await loadInitialData(fetchAircrafts, fetchUsersAircrafts, 3000);
+
     //* 3. Обробляємо результат завантаження
     //! 1. Якщо під час HTTP-запитів виникла помилка
-    if (error) {
-        this.setState({
-          loader: false,
-          error,
-        });
-        return;
+    // if (error) {
+    //     this.setState({
+    //       loader: false,
+    //       error,
+    //     });
+    //     return;
+    // };
+
+
+
+    if (error && error.message !== "Відсутній зв'язок з сервером «aircrafts-DB»") {
+      this.setState({
+        loader: false,
+        error,
+      });
+      return;
+    };
+
+    if (error && error.message === "Відсутній зв'язок з сервером «aircrafts-DB»") {
+      this.setState({
+        error,
+      });
+
+      await delay(3000); //! штучна затримка на 3 секунди
+      
+      this.setState({
+        //! Завантаження завершено
+        loader: false,
+        error: null,
+        //! Початкові масиви всіх моделей
+        aircrafts: aircraftsJSON,
+        aircraftsArr: aircraftsJSON,
+        aircraftsArrAfterFiltration: aircraftsJSON,
+        modelsSelectedScale: aircraftsJSON,
+        //! Стан інтерфейсу
+        showModal: false,
+        isLoadedAircraftsJSON: true, //! 📂 тригер: якщо завантажено базу даних ЛА з резервного JSON-файла
+      });
+      return;
     };
 
     //! 2. Визначаємо активного користувача за id з localStorage
@@ -84,7 +141,7 @@ export class App extends Component {
 
     //! 3. Якщо користувача з таким id більше не існує, видаляємо його id з localStorage
     if (!activeUser) localStorage.removeItem("activeUserId");
-    
+
     //! 4. Формуємо масиви обраних моделей
     const indicesSelectedModels = activeUser?.indicesSelectedModels ?? [];
     const selectedModels = indicesSelectedModels
@@ -98,22 +155,22 @@ export class App extends Component {
       aircraftsArr: aircrafts,
       aircraftsArrAfterFiltration: aircrafts,
       modelsSelectedScale: aircrafts,
-      
+
       //! Список користувачів із сервера
       users,
-      
+
       //! Дані активного користувача
       activeUser: activeUser ?? null,
       activeUserId: activeUser ? activeUser.id : null,
-      
+
       //! Обрані моделі користувача
       indicesSelectedModels,
       selectedModels,
-      
+
       //! Стан інтерфейсу
       isCartButtonDisabled: !activeUser,
       showModal: activeUser ? false : this.state.showModal,
-      
+
       //! Завантаження завершено
       loader: false,
       error: null,
@@ -139,7 +196,7 @@ export class App extends Component {
       console.log('✅🖍 componentDidUpdate_Перезаписуємо indicesSelectedModels в "http://localhost:3000/usersAircrafts/userId"');
 
       //? Імпортуємо updateUserInDatabase з "@/services/aircraftsLoadData.js"
-      updateUserInDatabase(this.state.activeUser, this.state.indicesSelectedModels, updateUserSelectedModels); 
+      updateUserInDatabase(this.state.activeUser, this.state.indicesSelectedModels, updateUserSelectedModels);
     };
   };
 
@@ -244,7 +301,7 @@ export class App extends Component {
 
       const selectedModels = indicesSelectedModels.flatMap(selectedId => prevState.aircrafts.filter(aircraft => aircraft.id === selectedId))
         .sort((a, b) => a.name.brief.localeCompare(b.name.brief)
-      );
+        );
 
       //! Змінюємо indicesSelectedModels в activeUser
       const activeUser = this.state.activeUser
@@ -356,7 +413,7 @@ export class App extends Component {
       aircraftsArr: this.state.aircraftsArrAfterFiltration, //! ❓❓❓
       selectedModels:
         this.state.indicesSelectedModels.flatMap(id => this.state.aircrafts.filter((el) => id === el.id))
-        .sort((a, b) => a.name.brief.localeCompare(b.name.brief)) //! з сортуванням за полем "name.brief",
+          .sort((a, b) => a.name.brief.localeCompare(b.name.brief)) //! з сортуванням за полем "name.brief",
     });
 
     const radioButtonValue = event.target.value;
@@ -421,11 +478,11 @@ export class App extends Component {
   toggleModal = (event) => {
     console.log("🌀toggleModal:", event)
     //! Перевірка: яка кнопка була натиснута - Registration або Login або Backdrop або ESC(undefined)
-    const modalType = 
+    const modalType =
       event
         ? event.currentTarget.textContent
         : undefined
-    
+
     if (modalType === "Registration" || modalType === "Login") {
       this.setState({
         showModal: true,
@@ -484,7 +541,7 @@ export class App extends Component {
   //! Вхід в обліковий запис ✅
   accountLogin = (userEmail, users) => {
     console.log("🙆‍♂️Вхід в обліковий запис:", userEmail, users); //!
-    
+
     const activeUser = users.find(user => user.userEmail === userEmail);
     console.log("❗️🗣 Активний (авторизований) користувач__accountLogin:", activeUser); //!
 
@@ -492,8 +549,8 @@ export class App extends Component {
     console.log("#️⃣🗣 id активного (авторизованого) користувача_accountLogin:", activeUserId); //!
 
     localStorage.setItem("activeUserId", JSON.stringify(activeUserId)); //? new - додаємо id активного (авторизованого) користувача в localStorage
-    
-    console.log('"свіженки "users__accountLogin:', users); 
+
+    console.log('"свіженки "users__accountLogin:', users);
 
     this.setState({
       aircraftsArr: this.state.aircrafts, //! 
@@ -507,14 +564,14 @@ export class App extends Component {
       inputSearchValueTrigger: false, //! тригер для коректної роботи інпуту після очищення
       modelsSelectedScale: this.state.aircrafts, //! масив моделей обраного масштабу
       modelScale: "all", //! початковий масштаб моделі в ScaleSelection (для перерендеру)
-      users,  
+      users,
       activeUser,
       activeUserId,
       isCartButtonDisabled: false,
       indicesSelectedModels: activeUser.indicesSelectedModels, //? масив індексів обраних моделей
       selectedModels: activeUser.indicesSelectedModels
-          .flatMap(id => this.state.aircrafts.filter((el) => id === el.id))
-          .sort((a, b) => a.name.brief.localeCompare(b.name.brief)), //? масив обраних моделей
+        .flatMap(id => this.state.aircrafts.filter((el) => id === el.id))
+        .sort((a, b) => a.name.brief.localeCompare(b.name.brief)), //? масив обраних моделей
     });
 
     //! Прокрутити сторінку вгору
@@ -549,7 +606,7 @@ export class App extends Component {
     this.windowSrollTo();
 
     //! Відкриваємо модалку
-    this.toggleModal(); 
+    this.toggleModal();
   };
 
 
@@ -587,11 +644,12 @@ export class App extends Component {
       isCartButtonDisabled, //! 🔐 тригер блокування кнопки «Кошик»
       loader, //! ⏳ індикатор завантаження (лоадер)
       error, //! ❌ обробка помилок
+      isLoadedAircraftsJSON, //! 📂 тригер: якщо завантажено базу даних ЛА з резервного JSON-файла
     } = this.state;
 
     //! Рахуємо кількість типів ЛА
     const totalTypes = aircraftsArr.length;
-    
+
     //! Рахуємо загальну кількість моделей <totalModels> виходячи з наявності фактичної ціни
     const getTotalModels = (arr) =>
       arr.reduce((previousValue, element) =>
@@ -602,7 +660,7 @@ export class App extends Component {
 
     //! Кількість обраних моделей після сортування
     const numberOfModelsAfterSorting = selectedModels.length;
-    
+
     console.log("----------------------------------------------");
     console.log("✈️Початковий сортований масив aircrafts з json-server:", aircrafts);
     console.log("✈️->✈️Запис початкового сортованого масиву aircrafts в aircraftsArr:", aircraftsArr);
@@ -623,6 +681,7 @@ export class App extends Component {
     console.log("🔐 Тригер блокування кнопки «Кошик»:", isCartButtonDisabled);
     console.log("⏳ Індикатор завантаження (лоадер):", loader);
     console.log("❌ Помилка:", error);
+    console.log("📂 Тригер: якщо завантажено базу даних ЛА з резервного JSON-файла:", isLoadedAircraftsJSON);
     console.log("______________________________________________");
 
 
@@ -655,21 +714,22 @@ export class App extends Component {
             }
           </ModalRegistrationIdentification>
         }
-        
+
         {/*//!  Реєстрація та Ідентифікація/Аутентифікація (Login) користувача */}
         <RegistrationIdentification
           onClose={this.toggleModal} //! відкриття/закриття модального вікна
           activeUser={activeUser} //! 🗣 активний (авторизований) користувач
           onSignOut={this.signOut} //! завершення сеансу облікового запису
           loader={loader} //! ⏳ індикатор завантаження (лоадер)
+          isLoadedAircraftsJSON={isLoadedAircraftsJSON} //! 📂 тригер: якщо завантажено базу даних ЛА з резервного JSON-файла
         />
-        
+
         {/*//!  Вибір масштабу моделі */}
         <ScaleSelection
           modelScale={modelScale} //! початковий масштаб моделі в ScaleSelection
           aircrafts={aircrafts} //! початково сортований вхідний масив УСІХ моделей
           isLocked={isCartButton} //! тригер: "якщо активна кнопка «Кошик»"
-          onGetModelsSelectedScale={this.getModelsSelectedScale} 
+          onGetModelsSelectedScale={this.getModelsSelectedScale}
         />
 
         {/*//!  Filter */}

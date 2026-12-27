@@ -9,7 +9,7 @@ const BASE_URL_AIRCRAFTS = import.meta.env.VITE_API_BASE_URL_AIRCRAFTS;
 const ENDPOINT_AIRCRAFTS_DB = "aircraftsDB"; //* незмінна DB (тільки для читання), для оновлення карток в початковий стан
 
 // const ENDPOINT_AIRCRAFTS = "aircrafts";
-const ENDPOINT_AIRCRAFTS = "aircraftsHooks"; 
+const ENDPOINT_AIRCRAFTS = "aircraftsHooks";
 // const ENDPOINT_AIRCRAFTS = "aircrafts1"; //! ❌ викликає помилку 404
 
 const ENDPOINT_USERS_AIRCRAFTS = "usersAircrafts";
@@ -37,7 +37,7 @@ export async function fetchAircrafts() {
     //! Помилка: 404
     if (error.response?.status === 404) {
       console.log("🅰️xios==>❌error-GETaircrafts(404)", error);
-      throw new Error(` Сервер не може знайти дані згідно з запитом: «${url}» ❓🙅‍♂️`);
+      throw new Error(`Сервер не може знайти дані згідно з запитом: «${url}» ❓🙅‍♂️`);
     };
     //! Помилка: Інша помилка
     console.log("🅰️xios==>❌error-GETaircrafts(Інша помилка):", error);

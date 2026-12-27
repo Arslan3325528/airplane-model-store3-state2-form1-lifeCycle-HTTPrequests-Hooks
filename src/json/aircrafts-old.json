@@ -1,0 +1,983 @@
+[
+  {
+    "id": "0001",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "F4U",
+      "full": "Chance Vought F4U Corsair",
+      "nickname": "Корсар («Corsair»)"
+    },
+    "info": {
+      "year": 1940,
+      "countries": ["США"],
+      "type": "Палубний винищувач-бомбардувальник",
+      "price": "$75000, (20,2 мільйони фунтів стерлінгів)",
+      "description": "Винищувач відмінно зарекомендував себе в ході бойових дій, перебував на озброєнні американської палубної авіації, в морській піхоті, а також у флотах Великої Британії, Нової Зеландії, Франції та інших країнах світу. Деякі японські пілоти вважали його найпотужнішим винищувачем Другої світової війни, а експерти американських ВМС підрахували співвідношення бойових втрат у повітряних боях за участю «Корсарів», як 11:1 на користь останнього"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/Chance_Vought_F4U_Corsair",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/6/66/Vought_F4U_Corsair_%28USMC%29.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNh-CpdG_a_fuuSMlc9VCN7ShubGyMaFx52L4FclMvqYWeuC99keF6BY8Wy5KTY1Tfqf0Q9Pa8LRYtV4ihBl5Un2hRhdm0yqIpu6RmKUVSXNqcipmN-iuBpIYlHtdP9vIiZEnvhs34g4B623cFbalwF=w1354-h938-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1940-01-01T00:00:00",
+      "end": "1952-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [48],
+      "colorsPrice": {
+        "silver": 540,
+        "darkGreen": 580,
+        "blue": 0,
+        "navyBlue": 0,
+        "darkGrey": 0,
+        "white": 0
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f4u-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f4u-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f4u-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f4u-comp-4.jpg"
+      ],
+      "actualFullImages": [
+        "https://lh3.googleusercontent.com/pw/AP1GczOPkbQOQaJ-OXoP8Vi0VWXbomtAYgnpeUR5r8m4QP896B7WW0e0zq2BQt32wMTAyUCkgWhF3nWEIdBJsEwFOQsIpwnuxOFR_hkxUKgqg3lBuZTE-PqoZMxf3RV6uPOQM9DtP_JE6v3Wjm4yraP4IS9z=w2450-h1838-s-no-gm?authuser=0",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-02.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-03.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-04.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-05.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-06.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-07.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-08.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-09.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-10.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-11.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-12.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-13.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-14.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-15.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-16.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-17.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-18.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-19.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-20.jpg"
+      ],
+      "_actualFullImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/f4u/f4u-full-01.jpg",
+        "https://lh3.googleusercontent.com/pw/AP1GczPL7iT8Y--wf0kFsl_BQY_fmBdQlBDuAxX7L9Joqz6NIHKhXgy7ztuuYzvdvdV7N92JCjGUmKabv8YAKs5JqwcXQVXowzcGLB_WAjLzFCFiZszDr9j35ZcaY2wc-Bs7cwTGEw0cJP5cn-FMB78XJl7a=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczM9ypcpGR_MLEyw2Qp8BXdHg4gLcZIScyHfT6Qbj49T8ShyEsOYdE_CDeTxYiQLd_pPn0oDZ-P41uaiXQkQNCagQ2MgDS3hBdvtT_MNlw2kKjsdobK9qPQyKy_AGLnQ5r6h43k0wJANB4q3Lkc96Ww7=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOwnujmmCo45CUKTOEtOGe-8QsXtcvz8SQoNTFt3H6BU8waWfo2dfBxsDJkB6_mEqABFh-vboKxNF6baHSojhHIGQtWi9S-GFAQWvpLu5eqs9epkQT_hmvZCFMUwSm-VDSx9B80E5BQp2Oe6pZkxx3E=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNiYKXkmL344a7bUji7lt-VOIfnHXijtFXEM-OH-99J_VoondrwarixVDkLVGRMx73xRGR64UEIxQLI2_-ZgBhRk15wZN8PuT61dCxv29A-5Ldqlkzhi4WuLKkIikuzc7YP4WlaQ96f6uqN3-pqrchY=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPFX54roZdFTRxMOj5ketM8vNdPs5_4gq3ZbQ2pxcFvfdjNuby3Sqeew32KiHhvhtHsOq-V76q3Mk7phfpmrkDNVfCGbPra0eRUWhkTCadcz0n4sSvdnEFxbIvIG9DfL9rUeqYPRWFSRENxHdo54c2n=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOIiUigCgTa6C5x9CqQ0Btl9LVBqkl67Ugg5iUHwqbSk31pMOqSK_5qFbs6_7W0Padof1_DqoEZrTGOg0zVfw4Rs9UDmacA5VuSACn2TTDPENy8MlPo6gWeGNW0fnMDKxaXARUuPgfn4YT8ZHlBMYWu=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMCZQ7c8mvMkk66uKCsCRYcYsUwOf0eDIFOiS4qIp7u3BVrXZoTVCXB7Q_cGuHxAJHejvvy1ZUcYE9O9hdzIheJ9bfbHtqq3yTWWK0ZPavuRrR5PigcOdxYESHki_tp4SvpUNtQZhqr4I1Vg9ayLvrq=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNKHLZyqA-CIJBQcn1zqlneHFKbBZsL9l8sRRoIu3kWwZrD1C8-H0-VJj24EKd9T79td1oA5OGGBmS9U79UEx5_kI-4FzLHFtaKW2toSYKkXNY_dZM4ik6xIhpNu9ZwelY55HD_4KaXgCKIUzvilLyu=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPhIamqkXRcXq0fwM-F0dYdY-GsrYy5aRs-LFIVOqFnhQUQU1AoPaX4VJoJErn7Op6dzh6jssStYapW3U0jVYQErJkfRPNujBlq7wPqgmLT8FvEoKPdEa9EAN_V8F50dVg7mlGguoS3F3QsstLqd-iD=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPD0RQXqFluYapoDw_h3MpCsM4--BF7OPoOmUR9MkK1bHm1uEf_cN2BDiLD1dPmugTbfTKEnRrZcr9BlvL5hHDt34bxViEJ-R89etkYPMolByEdfItU5Dq_NSeXktfmWVPf1_81UN8hCOSsqXQ4COxw=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczO4bHgQ8Wy6TCIf3R5EGY5mwbLPh_EPpA9g34KaGvtUMbNCf0fx2AgXGxoBasVLBn-Nf6AiY0DZooMzZq0Hv0xj4eulqjnisVvxvb98oH8t-yfxScnVK5VV7ZZwRqxZ5dhlENp-3IG7NRF_UYBkfS9j=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczM-oY1mL5uBeaMObpXtiEAi3SapYxYFrYvIPQWDWYKp6U6LVzSmRLFPQO2x9spPgjAHl8bTgy7bLS8kiGy7SkngLLdX3gZBV-kq_PCwwSlQH2mzBvhC9fves6jgLyyLou7ogcd4P0EoxskHMfY5IbBf=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczO16V9sRN95Tx7IveYarAb8SKowFIbRWInU6x6HBEA935iXiN_H_OnCNdFSuhSKZrPGHx9V57jF1b0mv0HMk4HhYUhZSdJtfpj2wThVtBHVjf0MryjbFNAfp_QJD0JtPz3oKDh-vq6RA2D12tgnKCSG=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNgz9Flb01mZJfJ_tMboudLIMQzF2N9SVSswwTqQR7YOzsuiCxxdvNO-6umAsf4EFayYUS_-4EMxwyOltafH2TjAG23yE_493wbv4_zTSbFPm4iaKuAqOaxZ4pZxq-jnp4vQvvyUwHh3izZdH0GqkoL=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNlU8fc6iBCf2pZdBQL7PWMYDoTSVGvKJYDTs9RXMDG05-_zzmCxOIPalOiMbnmnhyuL2rI1VS9_Wi_qNiw_yHX7CHxA2VrHGON5BlfM6hDi7tLXBpELKg4IIYo4g_xpzXF08BADxI0ePWn8CvJPKTo=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOTY_dKWbbD6lDtITWCM2ixLN1fI1SAGGE1gw1o-I_d3cFp22dpeQTWNIa6Y9Wg7UCxnte7FveeGKVuuLvU5ooYjt3nNZEobLey4NRS0X19LLDbgoPQ_Fuhua1DLdGUneCgnhsVmLCaj4MnNpLz73vQ=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczN8E1OlGJk8x6yvTojUkp-djyF7mYkPfzC7-lh8c7G1aOe7IYJYUOasO_yjE2Hv9TVv-Lce67aHs8_GH5S6BXoT28DQ3DlDw0x2HTdtkGtxmZbpo828UMRzwnZJrfIz8f3QrR1TWLO9xzUSBqK88YWO=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPxkzN9zSoT3A-rNngwquXtuXWq-UB0pkzyW3EYhUggSVm8wIWWZ4fsNJ4Wgooo1-6lenIjejGHX6yER63Aai6G7w-k0xvXDbCndK-HlxLiE3DH7YEax5M7rO8qoJpHTzEJ6yHzPTm0Q9Pv_-xgggB-=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczN6YOBBF_Bhh5sXz4yoGnpc6gxVsXvL5zu__jsgNUNsHvuYMVvNcWsDx-JnMsfZOyE3fTgxNXwuHqQDLiRuR4mNRHNMrmphdP5sPTTZ37HL3F-8crxNbBQRXwTeuEqQ856_4u7d1DoNqNAu6kCfOVv1=w2450-h1838-s-no-gm?authuser=0"
+      ],
+      "_actualFullImages_none": [
+        "https://photos.fife.usercontent.google.com/pw/AP1GczNHb6oX_TXg7Htgp-nMi96FW5ZZlldN5KR_PdDT3e3Hm1ta0FUiot-o=w2450-h1838-s-no-gm?authuser=0",
+        "https://drive.google.com/file/d/1QsOD3fUJvnKaDZ9HbJOLfIG_Xi6_hkPt/preview",
+        "https://drive.google.com/file/d/1QsOD3fUJvnKaDZ9HbJOLfIG_Xi6_hkPt/view?usp=sharing",
+        "https://drive.google.com/file/d/1QsOD3fUJvnKaDZ9HbJOLfIG_Xi6_hkPt/view?usp=drive_link",
+        "https://drive.google.com/file/d/1naBi6ZcMfplM2b62Jxoh7p3Wn5MvBNwV/view?usp=sharing",
+        "https://drive.google.com/drive/folders/1FrWCDHIzbj8ADx5LykHr1uwrSKc1m_cX"  
+      ]
+    }
+  },
+  {
+    "id": "0002",
+    "aircraftType": "helicopter",
+    "name": {
+      "brief": "AH-64",
+      "full": "McDonnell Douglas AH-64 Apache",
+      "nickname": "Апач («Apache»)"
+    },
+    "info": {
+      "year": 1975,
+      "countries": ["США"],
+      "type": "Ударний вертоліт",
+      "price": "$52-61 млн",
+      "description": "Основний бойовий вертоліт армії США із середини 1980-х років. На 2021 рік є найпоширенішим ударним гелікоптером у світі"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/McDonnell_Douglas_AH-64_Apache",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/6/66/AH-64D_Apache_Longbow.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczMbnYeuDGPNvEr3kWsshgXX0-8Ne6RfKAS4sWYMzqay2OKGMZkikQ2spNgM_ryE6ubEK0_LJapHh90UjzRd4qBkUU0ewOOVSiircxCHiFAPNnQowq_-ayME4Sks-yjWJkH6ZLtciiSabxD4Dhh6nhpj=w1315-h1315-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1982-01-01T00:00:00",
+      "end": "now"
+    },
+    "model": {
+      "scale": [72],
+      "colorsPrice": {
+        "main": 840
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/ah-64-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/ah-64-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/ah-64-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/ah-64-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0003",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "J-20",
+      "full": "Chengdu J-20",
+      "nickname": "Чорний орел"
+    },
+    "info": {
+      "year": 2011,
+      "countries": ["Китай"],
+      "type": "Важкий винищувач четвертого (п'ятого) покоління",
+      "price": "$100–120 млн",
+      "description": "Вважається одним із ключових досягнень у сфері військової авіації для Китаю і є першим китайським винищувачем п'ятого покоління, призначеним для виконання ролі багатофункціонального винищувача"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/Chengdu_J-20",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/a/a2/J-20_at_Airshow_China_2016.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOTj8ZD9RuRaphQgMDL1v_TlbRuOvT4XQ4pjOtVNkYlJ5UOMLlgS2ICFEuqTO0GCdstNp2fc8Afqji071tQzaHeqhw43MgrFt3tqqcpUHvPm9Mu6GX8uowuspCGXYyHAHl84SXBllsrKX-mWmcXNEkG=w1345-h1007-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "2011-01-01T00:00:00",
+      "end": "now"
+    },
+    "model": {
+      "scale": [100, 72],
+      "colorsPrice": {
+        "main72": 820,
+        "main100_1": 480,
+        "main100_2": 480
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/j-20-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/j-20-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/j-20-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/j-20-comp-4.jpg"
+      ],
+      "actualFullImages": [
+        "https://lh3.googleusercontent.com/pw/AP1GczN8Gaq_fw2l8hkdzp2Bzj7IoKbuTaDZbKtagGjUsQOwaLwUW-ojqYTAOqoCtEBlySBv5phh6q5Sdspj8t_mdjSivK71WHpdCvjwgKKhL8sQvGSKrc-sCAwWjf4e4tkehK7xWwdAFQBkfRA_4y_gdkgx=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPOp79qwGPxG87sAceL0aWWAfdvVceEBjljo39fZ7g8GtVoE3kPenYWSlSG-u5amkckBPGLXo2WrPq4dpMW1spqs5d5uGKIpp3sYJu14P49IHEEm0-e9UzaZY9VluHXcUrfXuVkqjFv_EgI4c054Dkc=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOekKZ67dgbA2VrPrfM65lOXtqNef_UiTcEvbNFIYQafR7XDPXCohHahmTOZF2ipusCr2uocuaAtQ0FRA_-tFMYIfQTOTgYuv9jPTOLPOfJA9HObqxZdb-lc09pFapwjjQpqVmtmX2vayDowTNvMBAZ=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPbuSBFbiJMEQl-iBsBAReQwg1kBsFhJ6zwJotySSlsyQ2v3TUJ56ribi5qIFV1jFEwL6hT6JujD4RUHUQq3qlV7GVPSgsJR3XObukPav4dIeajUigTY_MPoYtW82DbIcSfIY3jXs3F9CFeCkjn2k_o=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczP4XAdAf6FJlyDqDTcYQ27DAm362ftm1d3OPJZNX_odsuhcfjLpYhyJW394jdqJAQdvcYRWT_PGzFzbNNlfltMe7FWiB7hizAJcENBdmKSXTtfaWUjIxaETMaLVRMUBXz13iCkZIVS4gzVPUwhW9jen=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOc4_ve_RmgxpXq5b1x793Five4linfnZLdfsLzS2Um6WtbwBgo-3QItmKJZryBRzD-eW6lo0O-v4pHZt6cw42WW1rCtEEsp1lz4NogdZJjS9LuuGPgHR_t_XCC3BTZNYVO3DBY9BW-AeolS-k7cwoi=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNiXWN8FlFCP_KljN9T2gEMc1l7MbbHOUlnEyRKP_upa-Ok-ayX1eCBJ8aG34_E6-QwUXzaNW6h8b2jpovam1Ib07-rjmCS-ZDcGLGTkckBUh6Y2Ig1JubbCuTnz5msjzgnIyJLikEMVIPEEuxz4b0s=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNRwlkDHb_NTINDNyeilSX-UInSOm9gVTDW-bQ0cc3r8IsALTS1rMKEkGgtyhnYG0nUk1O15M3R-wwdOo1FlvTGQpN0jDpVXQGKEq3R8_0EiV2FsXz92-BuJgfGi_XjyqY80qTOe5nQ7_i0CGz2bsEb=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczObJ-nyL6tAv_0KCJGVaC5WJSzkuzfBnxDOvzcDS-AgMqFI-JTNqnqrCvSquq0uhSGq9A_Sxmr3W4Iq0Za3xlvJsjCQS1TBXp5ISyMmBBvtQiRUh_1u1GCQus_PPDtE2XG78KuHsk5MdrTFaRCy299x=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOcjgf1zZsC7iUpt8GtvAFZ0XXk8gesLAnIRWEDQdwGpxvs7jaco0zdjQCMAvbsEG4eLuis_HfakHI2mtr-BMoJ5G2HojwoZzfGUyu9lqBeQAOv8F9J8FlVPAmfbEtYXINxdPuYItJ8cuqPaHX0W9VH=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPsBr49FeV7nPtrAXhje4BLYAvMGilzex-nalPlymZvS_FlG_yXTAeGW_t18FjYp7cwWmIuxQ-gF2L7J2r_-hkf8dVDrnODES-PDgLaPCiQZyOsuWfqYhRU8kMF2ivd4V1MSgb3hyn02RKZb7Qov4Hv=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMut3l6NvUtyRJNqHUZ5eyhI-gkJR9Emu5QPyPt4zTwMvA-C1KqijKM1XISDJ7zRdzi1ijwMax23PqKjUMSzKIO3ZIR0Uq3BZG0AREbwDYr_g86mbwzQJeeOmsZsDFTCwz1dpwcDDOZstKF4VkF61vD=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMdLN9imYVxyFexbzRU3rbM9IJXOUojuxRQ6sAjU1C6M46KPv7WuS1Qil5hyNOrI5bqyDkrzyHwOi3qfXOO6j7l62mRaQvWlL_zM7SBcvRO5wDfF5YrOlFuFT0njTCfiKbZMnbyC3Mu5ZIOEJ3T-Hn-=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPcKKjSKFvSoRIuCP-ii1VErjDTf0w2uldurKA6GkuteXXpoO5cxxYlSrhvhLf1JrSc8nIwHydEBBaOLZF7mfQ_LuXAFtuDhVSn50E9PwjjlVWcl5f-s0KokvcfSqJLhBLVt9kaj90JpNOfh90Yl-jd=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPb9iEg_XATvWIORi6cSzayB7rFref2gF7aAcZIbyHmo2e6G0H0ZbqWU3yUIZR6oEjgvg-Cy13LM16Sx9pN-Tk6erujGRU6oSfcU-3Aim6wfHSkeG3iLQOD_QFx22CAx9ggr_0YJH2xzgi0o9Nu0qll=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczN8tQXJNhFU-CA2MsiiP_8uLmiDyI_aETpzaM5Kik7KML6FRrEKCGlgq_QUB5fkOV3GHMh_-pX6ROL93z8BrjIseBHpikyG2eCnCR9OTR6UX3Lv8S3oFlz2MJZKrflMABSPKE75pLjs-ms-0ZarOpTZ=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPx5-2ya0N2DLWG6_84bYIwBuAwleBEwGhRD8WaugyfHKLvdJdnRgAVNJAPXsujQ_aXB6Y9WONeCOKgxZRyYljGfTp5Q8MIxLP5dWPJDrH2tU6V9SzOde7J49yBa1HEPJrnJQgWc_CS8S3zH36Ab6Ss=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczN2FlH2jMd_U3mKxSsL3RxOncufPtauZQ8fZkrNrg0XDcFEM6cpWmhwHo4wIRbUEea__Es_AFskxkwKJ4QLgtPsULYYCFoULokTX5UKo56CRWBQKgrlLocdwZbJrH9zRPTtGYTWtQzduZ6NrpTNCBWA=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczP5xISbQfOAsrtpNgroRqJ1SXXBSA6-nDsref2vMoGmm8JNpESSSFJ2nIB5lk70BNgEaADt8zXw3ctnNT2Pj47WLpK4DU0w5BoFCawGyIX4huz_OtBQrp8_AOt8p4rfVHUYji9pxM3O_9By5nx-RnaK=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOhHeRBQdsczXNf1uUpshefJxGh1D16998gzJvspWv6kIx2kyxS5RBtP7jy2R2hptlRuic8tt7dUs6IG6qqZb-s7e9df-fzpke8AlWidHf6AbFMindk528KzmgWyyeeGIfGVsjKhNTvPMh45Cy6RQjn=w2450-h1838-s-no-gm?authuser=0"
+      ]
+    }
+  },
+  {
+    "id": "0004",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "A-10",
+      "full": "Fairchild-Republic A-10 Thunderbolt II",
+      "nickname": "Бородавочник («Warthog»)"
+    },
+    "info": {
+      "year": 1976,
+      "countries": ["США"],
+      "type": "Штурмовик",
+      "price": "$18,8 млн",
+      "description": "Одномісний дводвигуновий штурмовик, призначений для надання безпосередньої підтримки сухопутних військ, ураження танків, бронемашин та інших наземних цілей"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/Fairchild_Republic_A-10_Thunderbolt_II",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/8/8d/USAF_A-10_Thunderbolt_II_after_taking_on_fuel_over_Afghanistan.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNHIIMUhJ_Aaep26EjuzzY6weX6Jg-vGVpL_62tWD9Ue-RxQR77-893d0qfKlohj8kvaSC7L72pMCJw9WkO4y2delL3l58a2oeNHR8cYpCnkxJzryZ9USP7bZN_F5cVNe-7UmhmFC_xX2_SaEZhLMud=w1359-h1437-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1975-01-01T00:00:00",
+      "end": "1984-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [72],
+      "colorsPrice": {
+        "dark": 750,
+        "green": 780
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/a-10-dark-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/a-10-green-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/a-10-green-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/a-10-green+dark-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0005",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "F-22",
+      "full": "Lockheed Martin F-22 «Raptor»",
+      "nickname": "Хижий птах («Raptor»)"
+    },
+    "info": {
+      "year": 2001,
+      "countries": ["США"],
+      "type": "Багатоцільовий винищувач",
+      "price": "$143–180 млн",
+      "description": "Малопомітний багатоцільовий винищувач «п'ятого покоління», розроблений для боротьби з авіацією супротивника, прикриття військ та тилових об'єктів від ударів з повітря, протидії повітряній розвідці супротивника вдень та вночі, у простих та складних метеоумовах"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/F-22_Raptor",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/1/1e/F-22_Raptor_edit1_%28cropped%29.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOMavfHaYVT4eTIeMRu7Nf0sCXN6W5n2fjjpna_xFwpNWe2F4smHwIEGN_HY2aDibjQrABBD7JhPCvrZHtfN2jOP4ilY-rD94SLpTB62YeBBOLrVzKEQ7y-ck57_vHkvteGiAG23FrQYXA5mQeriSIx=w916-h907-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "2001-01-01T00:00:00",
+      "end": "2011-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [100],
+      "colorsPrice": {
+        "main": 590
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-22-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-22-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-22-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-22-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0006",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "B-2",
+      "full": "B-2 Spirit",
+      "nickname": "Дух («Spirit»)"
+    },
+    "info": {
+      "year": 1989,
+      "countries": ["США"],
+      "type": "Стратегічний бомбардувальник",
+      "price": "$2,1 млрд",
+      "description": "Перший сучасний важкий літак зі схемою «літаюче крило», призначений для прориву щільної протиповітряної оборони (ППО) та доставки звичайної або ядерної зброї"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/Northrop_B-2_Spirit",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/3/3f/B-2_first_flight_071201-F-9999J-034.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczPlOJa_nz3Ch08sMU0GWfU3ZsRJsitvgpvb1tBucxFF2I7J89X1JhWGP-7BwF_LdZHkk2kbWWx8msIXr4YId3DiOkbmnLI91WJik0QPR5VmE0QoV1sY8HrOQztzLhCxVro3bA9kO-PGzA0Vt0iOUHIZ=w848-h847-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1989-01-01T00:00:00",
+      "end": "2000-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [200],
+      "colorsPrice": {
+        "main": 460
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/b-2-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/b-2-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/b-2-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/b-2-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0007",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "J-35",
+      "full": "Shenyang J-35 Gyrfalcon",
+      "nickname": "Кречет («Gyrfalcon»)"
+    },
+    "info": {
+      "year": 2021,
+      "countries": ["Китай"],
+      "type": "Палубний винищувач п'ятого покоління",
+      "price": "$80–100 млн",
+      "description": "Одномісний дводвигунний багатогодинний багатоцільовий літак-невидимка спроектований із застосуванням технологій «стелс» призначених для завоювання переваги в повітрі та завдання ударів по наземних цілях, у тому числі у варіантах для ВПС і авіаносців"
+    },
+    "url": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Shenyang_J-35",
+      "main": "https://focus.ua/static/storage/thumbs/1840x930/e/b5/eibsv6-3c005ff49a942c5f05fa898e73848b5e.webp?v=5162_1",
+      "main2": "https://defencesecurityasia.com/wp-content/uploads/2026/01/SEQUVKBGWVNCVB7ANIVMEZBJK4-scaled.avif",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOVEGi_WSDdUwM00yPsF3JjXpGDM-uvpYGuawEYe4qIjypQQQGfL59PeFx7qaLoGmqhIviddOyCNVKtpu5ZGOex5L6x_J9DCaj1BCUGEDG_gEATmjvd0_FoI_W5I8c3m8a5Dt5YwctxsslH7McTK-eF=w1351-h987-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "2021-01-01T00:00:00",
+      "end": "now"
+    },
+    "model": {
+      "scale": [72],
+      "colorsPrice": {
+        "main": 570
+        },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/j-35-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/j-35-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/j-35-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/j-35-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0008",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "SU-25",
+      "full": "Су-25 Грач",
+      "nickname": "Грач, Лягушачья лапа («Frogfoot»)"
+    },
+    "info": {
+      "year": 1975,
+      "countries": ["СРСР"],
+      "type": "Штурмовик",
+      "price": "$11–12 млн",
+      "description": "Призначений для безпосередньої підтримки сухопутних військ за прямої видимості мети, а також знищення об'єктів із заданими координатами цілодобово в будь-яких метеоумовах"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-25",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Sukhoi_Su-25SM_%C2%ABRoman_Filipov%C2%BB_05.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczO8jD-mHi9beAi08EtchDq7UWaoJbXCMaGZ6OHulXsFEZLP-_IRMaEtDuFZu4c1rmU0TiF_DjlfQMOK-Ac6uhlgRe8qe5LYmE_2njF4NFyZ7WwyFbvb6KXHo5NxAZguxz83Q76r7Ebk0XHpCoFAOfFT=w1298-h935-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1978-01-01T00:00:00",
+      "end": "2005-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [72],
+      "colorsPrice": {
+        "rus": 730,
+        "ukr": 750
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/su-25rus-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/su-25ukr-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/su-25ukr-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/su-25rus+su-25ukr_comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0009",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "BF-109",
+      "full": "Messerschmitt Bf 109",
+      "nickname": "Мессершмітт («Ме-109»)"
+    },
+    "info": {
+      "year": 1935,
+      "countries": ["Німеччина"],
+      "type": "Фронтовий винищувач, винищувач-перехоплювач, винищувач-бомбардувальник, винищувач-розвідник, розвідник, навчально-тренувальний винищувач",
+      "price": "42900 рейхсмарок, $23000–27000",
+      "description": "Одномоторний поршневий винищувач-низькоплан, що складався на озброєнні «Люфтваффе» та ВПС різних країн майже 30 років і був одним із двох основних винищувачів «Люфтваффе», наймасовішим літаком Німеччини протягом усієї Другої світової війни, а також наймасовішим винищувачем в історії"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/Messerschmitt_Bf_109",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/9/95/Messerschmitt_Bf_109E_at_Thunder_Over_Michigan.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOWVFojsM7hwkdx3rmAVLM8AAi-j_hnPT3Udrm7eUQT3cx5NHYTEhaNj-grL2Nm4oKkCpHuBO-EX8VYbq-0iCwgn1Eco5yMATFdm0p4yzUYpgib9qwCtNRhyrbIAla7i_iDZhystPFeW2KqC5oK6tcO=w1330-h1159-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1936-01-01T00:00:00",
+      "end": "1958-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [48, 42],
+      "colorsPrice": {
+        "green": "_690",
+        "black": "_620",
+        "yellow": 690,
+        "grey": "_650",
+        "blue": "_670",
+        "White": "_630"
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/bf-109-yellow-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/bf-109-yellow-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/bf-109-yellow-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/bf-109-yellow-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0010",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "F-14",
+      "full": "Grumman F-14 Tomcat",
+      "nickname": "Котяра, Ловелас («Tomcat»)"
+    },
+    "info": {
+      "year": 1970,
+      "countries": ["США"],
+      "type": "Палубний винищувач-перехоплювач",
+      "price": "$60–70 млн",
+      "description": "Двомісний реактивний палубний винищувач-перехоплювач четвертого покоління з крилом змінної стріловидності, здатний завоювати повну повітряну перевагу в безпосередній близькості від авіанесучих кораблів, з яких передбачалося використовувати ці літаки, а також повинен був бути здатний завдавати ударів по тактичним наземним і надводним цілям"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/Grumman_F-14_Tomcat",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/f/f7/US_Navy_051105-F-5480T-005_An_F-14D_Tomcat_conducts_a_mission_over_the_Persian_Gulf-region.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNyRJlWO2ki4tSpbCXhowMOcD6DCnUOqdDbrrMuObFy8W7mv6uKdL8K_HUO2N7OlNQaN2U5BDQTuatfMaaVjuhD9s9rJYSCq_tZQAxaQ-ydFSJ8EwF8rPsFPoZvJXyI60CKHc_YSo4y17xUPf0yiSr_=w913-h847-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1974-01-01T00:00:00",
+      "end": "1992-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [72],
+      "colorsPrice": {
+        "white": 830,
+        "black": 850,
+        "desert": "_900"
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-14-white-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-14-black-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-14-white+black-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-14-white-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0011",
+    "aircraftType": "helicopter",
+    "name": {
+      "brief": "EC-665",
+      "full": "Eurocopter EC665 Tiger",
+      "nickname": "Тигр («Tiger»)"
+    },
+    "info": {
+      "year": 1991,
+      "countries": ["Франція", "Німеччина"],
+      "type": "Ударний вертоліт",
+      "price": "$39 млн",
+      "description": "Чотирилопатний, двомоторний ударний вертоліт, який має відзнаку першого повністю композитного вертольота, такі як «скляна кабіна», технології малопомітності та висока маневровість для підвищення живучості"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/Eurocopter_Tiger",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Eurocopter_EC_655_Tigre._Festival_A%C3%A9reo_Internacional_De_Gij%C3%B3n._Gij%C3%B3n_2016._%2827900053383%29_%28cropped%29.jpg/1920px-Eurocopter_EC_655_Tigre._Festival_A%C3%A9reo_Internacional_De_Gij%C3%B3n._Gij%C3%B3n_2016._%2827900053383%29_%28cropped%29.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczPiy9v8KfUC_t5tRJrspcxBwYn51NwPkDONZ7YqnKCdnXQU_RLRMFuMTDvSeLw7H8L85J_sThjTBQ425WFvUmcihoxOt7BGmDKbyRcQDFfWYC5ywTQp6spBMyV9k9xDftkW98a1i2qu9zCRcvrkYxpj=w1319-h1315-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1991-01-01T00:00:00",
+      "end": "now"
+    },
+    "model": {
+      "scale": [72],
+      "colorsPrice": {
+        "main": 670
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/ec-665-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/ec-665-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/ec-665-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/ec-665-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0012",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "MiG-15",
+      "full": "МиГ-15",
+      "nickname": "Фагот («Fagot»), Карлик («Midget»)"
+    },
+    "info": {
+      "year": 1947,
+      "countries": ["СРСР"],
+      "type": "Реактивний винищувач",
+      "price": "$100000–300000",
+      "description": "Найбільш масовий реактивний бойовий літак в історії авіації, що складався на озброєнні багатьох країн світу, що став одним з основних винищувачів, що брали участь у Корейській війні, застосовувався в перших арабо-ізраїльських війнах, і в численних менш значних військових конфліктах по всьому світу"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-15",
+      "main": "https://armedman.ru/wp-content/uploads/2015/09/mig-15-6.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNLy69q5N36C6lbTE48x-oGU1MYHstJsEJdEsv-sHAhcLywlXtCbZ2_5IJXYXKeL6Yquom5hXyT0chFc02LREQeLe6g32eN0YnHJif-SOv3_Oi8WilcKWxWKu1toPnmLd0ydSQVwllAkKWA6TsuiQJi=w1275-h912-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1947-01-01T00:00:00",
+      "end": "1959-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [48],
+      "colorsPrice": {
+        "61035": 0,
+        "61036": 0,
+        "61037": 0,
+        "61038": 1210,
+        "61039": 0
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/mig-15-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/mig-15-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/mig-15-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/mig-15-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0013",
+    "aircraftType": "biplane",
+    "name": {
+      "brief": "O2U",
+      "full": "Vought O2U Corsair",
+      "nickname": "Воут Корсар («Vought Corsair»), Ленин («列宁号»)"
+    },
+    "info": {
+      "year": 1926,
+      "countries": ["США"],
+      "type": "Біплан-розвідник, корабельний розвідник, легкий ударний літак, зв'язковий та навчальний літак, патрульний літак",
+      "price": "$15000 — 16000",
+      "description": "Палубний біплан-розвідник та літак спостереження 1920-х років. В 1930 став першим літаком Червоної армії Китаю з назвою «Ленін» і використовувався для розвідки, розкидання листівок і бомбардувань урядових військ. Одним із найвідоміших епізодів стало бомбардування позицій Гоміньдану в Хуан'яні в 1931 році"
+    },
+    "url": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Vought_O2U_Corsair",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Vought_O2U.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNiPFosEO9ESpvC-kJru1VOYYYhMIxHym3j_PhATKDCghvYMpYqGmuWr1OcG97jJTQjFx2JcyUN5H0qej6gpl3lVlkb0rqymMgDDWsRimNcBGBc08CFAxR8dACwmW-fGhyt99_IktgF33lI9RP_IlaL=w1309-h1222-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1927-01-01T00:00:00",
+      "end": "1930-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [48],
+      "colorsPrice": {
+        "skyBlue": 1040,
+        "grey": 0,
+        "yellowGreen": 0,
+        "yellowGreenWhite": "_1060"
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/o2u-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/o2u-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/o2u-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/o2u-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0014",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "F-15",
+      "full": "McDonnell Douglas F-15 Eagle",
+      "nickname": "Орел («Eagle»)"
+    },
+    "info": {
+      "year": 1972,
+      "countries": ["США"],
+      "type": "Винищувач четвертого покоління",
+      "price": "$90–117 млн",
+      "description": "Всепогодний тактичний винищувач четвертого покоління. Призначений для завоювання переваги в повітрі. Відрізняється високою маневреністю, швидкістю та потужним озброєнням для повітряного бою. Активно використовувався в модифікаціях Strike Eagle (ударний) та Silent Eagle (малопомітний)"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/F-15C_%D0%BD%D0%B0%D0%B4_%D0%A2%D0%B8%D1%85%D0%B8%D0%BC_%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD%D0%BE%D0%BC.jpg/3840px-F-15C_%D0%BD%D0%B0%D0%B4_%D0%A2%D0%B8%D1%85%D0%B8%D0%BC_%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD%D0%BE%D0%BC.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczP566NGFuHUUjOTI-CkAqEMbLTBrN7QCQpFuy1UjgtbEtKgMXEpmL_6mt30qm5nTGszZRa6e5RkgsYA9BfPJCOqHwP7KRigLsk58gdmdsBa84o2zrnruIJXpUrJcgqaebOa7oT-zz5DK_x7sPpHFLSy=w1400-h1002-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1976-01-01T00:00:00",
+      "end": "now"
+    },
+    "model": {
+      "scale": [144],
+      "colorsPrice": {
+        "main": 370
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-15-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-15-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-15-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-15-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0015",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "P-40",
+      "full": "Curtiss P-40 Warhawk",
+      "nickname": "Уорхок (Бойовий яструб) («Warhawk»)"
+    },
+    "info": {
+      "year": 1936,
+      "countries": ["США"],
+      "type": "Винищувач, штурмовик",
+      "price": "$44892 ($650000)",
+      "description": "Використовувався для знищення наземних цілей, колон техніки, складів та аеродромів. Мав дуже міцну конструкцію та рідинне охолодження, захищене бронею. Міг витримувати сильний вогонь із землі та повертатися на базу з величезними пробоїнами, але поступався німецьким Messerschmitt Bf-109 та японським Zero у маневреності чи скоропідйомності на великих висотах"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/Curtiss_P-40",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Curtiss_XP-40_in_flight%2C_circa_in_1939.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOFo9Kwy_PMNwsfKRVcz29Ubf0kFFQ8lvy2WMGzM5MZUghz93ZnpAi1dy3eS_c3WYCMcerwbW4nHZ2DwwWADEwGTUEbTij31UlOVrhih1SGhW4m5CUgiiFV-dN3y2J6XLHJMd9ShCPv6eiZcIyn38XR=w1313-h941-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1939-01-01T00:00:00",
+      "end": "1944-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [48],
+      "colorsPrice": {
+        "61028": 0,
+        "61029": 1200,
+        "61030": 0,
+        "61031": 0,
+        "61032": "_1100"
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-40-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-40-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-40-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-40-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0016",
+    "aircraftType": "biplane",
+    "name": {
+      "brief": "Hawk III",
+      "full": "Curtiss F11C Goshawk, Hawk III, BF2C-1",
+      "nickname": "Госхок (Яструб-тетерів'ятник) («Goshawk»)"
+    },
+    "info": {
+      "year": 1933,
+      "countries": ["США"],
+      "type": "Одномісний біплан-винищувач, бомбардувальник",
+      "price": "$34000 — 37000",
+      "description": "Використовувався як швидкісний винищувач, а також для завдання ударів по наземних і морських цілях. Виконував функції пікіруючого бомбардувальника. Міг нести одну 227-кг (500-фунтову) бомбу на підфюзеляжному вузлі або чотири 45-кг (100-фунтові) бомби під крилами. Мав шасі, що забиралися (вперше для винищувачів Curtiss), що дозволило значно збільшити максимальну швидкість на 27,5 км/год більше. Модель Hawk III була спеціально адаптована для продажу в інші країни (зокрема, Китай, Таїланд та Аргентину), де вона стала основою винищувальної авіації в передвоєнний період"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/Curtiss_F11C_Goshawk",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/3/30/F11C_Goshawk.jpeg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczPiHB8bunSjpeD-To435tXpxzeGnIKElBD3uWEF2OoyXaCeUjNmwtk83q9ZitWup-0GN4ToisuG88n5eUNPiHfEPgh4ZHxedsE12VtFo_GK95cyaRA_W5vBDyCHbnzkyzyzfNJD_VGhDk8hBPegEcPF=w1336-h939-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1934-01-01T00:00:00",
+      "end": "1936-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [60],
+      "colorsPrice": {
+        "darkKhaki": 830,
+        "armyGreen": 0,
+        "grey": 0,
+        "black": 0,
+        "blue": 0,
+        "yellow": 0
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hawk-3-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hawk-3-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hawk-3-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hawk-3-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0017",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "P-51",
+      "full": "P-51 Mustang",
+      "nickname": "Мустанг («Mustang»)"
+    },
+    "info": {
+      "year": 1940,
+      "countries": ["США"],
+      "type": "Одномісний винищувач далекого радіусу дії",
+      "price": "$50985 ($2500000 — $4000000)",
+      "description": "Був одним із найефективніших та універсальних літаків Другої світової війни. Використовувався як винищувач супроводу далекого радіусу дії. Виконував завдання винищувача-бомбардувальника, пікіруючого бомбардувальника, тактичної розвідки. Мав відмінну швидкість і маневреність на великих висотах"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/North_American_P-51_Mustang",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/P-51-361.jpg/3840px-P-51-361.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczM9J9cv8oKAH_dInLqEzeCDPiAm9tVnQe1_8Kq79P9337qKXLhXnFagxsdXRU51R6OfNaUUwXtie38UlIMoSCTUEe7NvBDKZ7pQhbHLCLGF6-J1rd6TIBBqrpnG_9J_ptJOQOl0B8a9NKUc9EoyIwL5=w1276-h1293-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1941-01-01T00:00:00",
+      "end": "1951-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [48],
+      "colorsPrice": {
+        "white": 0,
+        "silverlLight": 0,
+        "silver": 0,
+        "silverlDark": 660,
+        "grey": 680,
+        "green": 690
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-51-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-51-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-51-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-51-comp-4.jpg"
+      ],
+      "actualFullImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/p-51/p-51-full-01.jpg",
+        "https://lh3.googleusercontent.com/pw/AP1GczPJ7UL1IR8yatxiN1TqrqtaX-zoGVC3t8z3OHROCYMB5JajC7mKEKJgcQk0Qb4WeN1MpzW7ev_HngI0BbWvEpFqn8s7jatKllnvHtHBwsRZ6jtK8YbmkCIzEArCaLUfraNPPV8Azvy8sokCX2wGyMaK=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMYyRQF_TuL8YACBkN0m3pePjpv8aIuO85e78qHoHd9aBU61ErtNhgGcxKc2brhM1KQKbkh2qUvu1RMak69HZX2C_XJFPLXMZ1WgFYw7aZJksZuHm90WsH16HFt3rM4IWahsTAtliPlgLQdoBUh1EKs=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczM2cjVQf6mO_ILefGnMrpyV3cB8w7hfFFqlYDsJmxTkxDRWFxo_pSolkPQ3f2c5Rn28axB2uKfgy7R9FGGbbqShe_9jpyAFrqmp66MOW0HfsnIZJ4KpqwKTucRrbuXqh-a04HnUmdkJgUMMcbVQBE6O=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOpGAPvh9Ks74NCBeGXdr0zLxkfouIOlvX0kNqpxlz39VFO1emsfWdNxQ18mllD8JfgsyM6d1SidxiFwCpiwPi1h0UfeLukRRuwCaH8J-Gi7gaWQ9jkEc4E3DXNzWKZSz3ulvG55UxxL2i9SHeizK9e=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMw_C_L5WKCHg5tJ746mF7ecVgWxXDTAs6s53YRIzfR38BGerLz1ab5PgQS1bPXE6ATZ_9EdWe-f-Yc9tBak2VHLn9J6Klvcf4gyNdYPXSJbjjxFrRiXloRgi5evJCt-IrPGn0DWO6s1o6iumV5y_sR=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczN-Fw9qIHXqoQN5l0OQQuGKWhbyDiooRubZElboIDlMDDLDypX8H9uCrnqAZ-eL5L3VxcieueaTXFQqiJ5GvhuM3qRzfBDkgNjscEbfZpmOl7b3c9QWEwo1yQJ7iQXk3pVOkgFS0wWTov6BAlSumZtk=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPyM7pEYfUBO3qsLYzQQRRSF-Py3NpyvQ8KxdObQk2ecgPMC_fOQDKBqjM6QI1gm9exsJSaHk7xXBrJXXz5rMO6SB_Sm7QUmCTBLQerW69bGTkJU_2heLw1MhVwuLWgbNOa_X7FhK0eAUf289OANdtb=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNYA6hOWVIni1ZvIv9UJnOVPW9OBUaVsjqA5qh9ciACj-ycBBxVyGY5S-RGJ-CHIF_HacTNFN7-J0IqLf3xwhCznlWZkY-chIvQYSrEaQBs5YRgvfPsgkJIw4CJc-6Md5BUrnjs-AclavXyW_QZUTA-=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPvTzoIUfhMqTw1Btn1RAnyfBG9WKoS0Iwz0c87x8UmGzgjQFfC_w9djM2a6SDUS0_hyKtNZDTTT8d49BcxRWaDdOuqnbaC-oa1QY3fh17_Of7tjnUeJXPVCCxBKs11-KXaNoggaLn30ehNY_hE66FK=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOCiDpxXJxNF6GYjv7KwxeKZ8R-kTunDTXWu85NecvQfvSW57ub43uKZBIyPEsNokaqtXuCFovywM5Il6WU1uDZV4Q_AQPx6aNVHSJJvXQAjqMDMdaZw2ZzNPfCJHNJ4GvFQq-Pmi1a075t8-ye-uo4=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPZQ-My7d9mxQec4d0Cn2ueBXpCNqgqaHHR79d0LAY2MGmH-CqDTzez7chRFSHNMvnsZ46LyZXfmiC9S0RNovRHmq9-xD1-RS8j_kSLqTlPCDHyD0xOFiaiiGGsTnUD9xjTkWJE-Q3Lvrf1RAvK1XJC=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczM8kTbWyOWnFM0FdhvSwtMouZtSEekBjjGbhUIkKyM2q8Mik1cZbKaHIMl-1vJjjDKrruozxQZbm00YaBEOPmCUCsSXRkrZwFiL3QQypzsuTIk4Rhc7Xm2lBIS_KrNb4rBYw3lWGDvxUFHbq_6KiTXg=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNJWzWjUZKN9aJo1EgdYjeFGqrEd1f0XWR5bjP2GtaSiY9oArcE3wVH2YSyoeVNAgf__Q1YocOAkEyjoJjdTU1s4Usccll58riDLXjiVGSLMBoU3WeVcx_5n_4A-4YaIfNaJ-p1vMAxE50DRPciQZaE=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPmJZT0MspVFbU-IME2wmqumr-vse-MOM4NNcXnZMr5o9OIPQ9iXkb4id9j3zGz1voYBZAavXqF6WU9TsEhvbErhGRBibkOQi71dl_hLGhIfiWik7IGzUQO0bolKKkOvSC42tGZBKetUOKO9F2s8hkr=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNVw0Vt_IcoXwI3SvRJC7qSRsPqhh-gfOXzdeMojr1mA8e4F1lf8x_LdLsDu2IOmlBNc6Cm2Vj5aZHZJyq-13PVPT0-Nqc0Fu-KFrOItYOIjo1GiWXxJaH_hnq0tIepq9DPPtZgjGIBO9QIUSn1fnpC=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNMHbbdzx9pq7cxrivc2l5tkMZ-c7johc2atGwKHlmnYVBhGEHd0CvcrvXb6OKIMEvZ4t9MAtyzFfruSzOERvaIOFjZrvZLwo6An8iVyFfusObnEDKxM2hbsq5JVDN8CfVUjLSQx2K7jV9Lljc-8XVK=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPyQpCcQi_PzCfDpmyHJBsKmpiCfVn44z80FLjpz6yHgKyTCG0lZkqcknvLtgI75SoYjquYVJ4mciM_c4d1VM-XshJNsunwti9-NYkLu6i9eFZM7EFm_JIPPhA7xQZo9ke-SQQqDf0ZCUiArBPK-Qmq=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPur9kCe76M3Oxd_2IyhD295ZrMUv4maXdGCrgeRJMQFjazuDIsBGOMHrdRz1clzwMu9ukVXbhRi8JSnVbzLm2TTr0QS2nlRjhy7P8lLq6rHDfmH65ExY8NWe9zwLynQvRRBjJzc96XeLH7MX__bEt_=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNw9FiisIK9JnlG55S-f640ZrZJ-FXKPF1KorCtyx-0QJv79K3gCmw-oNepft0EjNPzQcikhH_E2ZNby1qWH_I28FKikMi-rnZ5woUH3qy2SSmAOzCW72tM03NzwWequQF7Cb3Kan9nCnnKciieCOUR=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPTp53TankCOlIwVzGcFYLT70rAolW3fi25xZQcrryQebB5cq_vBsjkQ3OFdV-JX2ce5xuBPaG67ywPqX-soM9giFTvzpkLRPPBc15WxJpF2G_F7iQDG7MfpG0DrJuA8NwMmw5ppo1pzlcOHLK178Gd=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMkf299nzaT2xYmw9PivKjVi7YlZQh3-S8W-9brNpogPhLMfyl35tFCQgUJyYsxVR3PmgYdy4o2g-9C0D_RS98rf9aBHcurUQsd1aR_GblCvC7gKAayIDCvuNVPBH7DEt6ENXQPW-o2J7TXyHgGYZin=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczND0pyU2GhrhV0-1-dtoxti0Npol4OQQ0j8f-6FDbK8jRjCmvEHNIAl-x6MytuaNUL4Q4q8BQZUN3Jz-DwsTTsWabwg2q2pUoVXrCb4uNXWdBt9JhhtN7agzEnT-O51wecoH1wAXPRz2h__xk_LpfpM=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPBSkQGCsyj4CNvuibDUz8eVofJZv86TGdnVI48971k2GOqT5EW4cLU80vgzRjM9SfZLipcEL6FrXKs-pc4-I4vtb-hc-6-cMgYY40xVV9yEaGtdCxyi5phf2nb1BnSBlQ7h8KKF2dkjx3RDf0I1hI-=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMOmmAfptYddhBVwHSGzgIyG2GVJuyQuqQPGGxisgiaVmDF9CKC1c03CoDbrIRz-TNoeWudIY7x3CkLTbmK3YrLUXOX6xXxpZjy5-kZ8NvClPsB9g98Mum9dyrUgKSOE44X_yN4pp7FTdN5JTaEmLpe=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNUr9l1SlkxZNM9FszUqhkmKj9HnehM6-UGP0T5r-hDioqN11NmSpogzm5h3PaYVRSeb8xTHqrHYfGq3zCRH1zeVjz_nYTtqHDJms-y2IaRj1PzHR_quiCX76iImrQbYKRfaCD65DySP2p19Xlwg5Kf=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOX5_x4pbZOeD8-oOijzbwi1s6PN-WtIaNjZ0V8P4wUAAJi49yC8Ckpbr_n7SAjtvyuyrye-CuliozoDV4YKL_PY0eTI_78dIrsfT3FB5CaDwYT2J86GyYHY8af-HhzosaGfXpy8I3-C1_Un_24o0ag=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMwmNtVHHY74v4iSKXrl4-mFpCbKPIMST7gRLRkk11avgecWMhldDSWywY0Qhw7-yXC7voBRXaQ9qA4KDXP9r7GB9TZsR1qDDzgOZgJomrl1SEACY32NBljoCBBkBnWUbebYMzij39ND23GkhLQNe55=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczO1zfVNOIlqRFerfDiUy6joeU961kerenIQE7unwsQUIGBy7ZIcX8P9JzLnYqHcRRWnVtUeeRj6Infd7miS4wpdNypL6ZmlTo7EFs8QzzUew7nFghRFQDVUXxcIrAOVK5xB9K1cmiOByBh6aKrWUpZ5=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOsTWs0_uEc2E79Qqob9hUTRjRiPBXbh1EfBtBRQKj5zBq2xqsVsW1JbjnNrCY0vLaYYNQC9WuUjfBmUvqOp58TEiLIohevmlirZfrAZUSzZNuDspH-h5MxlnR_I2QSF_bA53HCkUwJBaZU0x8dJHh8=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMZNtviibyr6ZCWoVNKOARSHtTAdHF2JMUBAPxh7QChbn4af-DTbJLTL8fRQ86GsbIMBMgf2eXs6DUOiJD4EW7q-majH5e0faDdReWLoqJRfOXu1oLNfZqwUyBqSQD90IRnJZLRaLrG59aHKG5wZAOF=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczN4N1_kO11fgzzLyRhwUg9Qj2wJ1ICxUMJSJrYuB1QdlgJCCkxAFJSCXpdwA-1pCZTFIuzyOeS7Fcpjlmfm9Fg_za026zg7TdPI8e5ehi_IYCS8QR1i7J2H8DG55SMuiIg8beFW2N1GecD2tCJPWJuf=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMcH2PXQJ9V6AE9qou1bLNR0e4aIiTcG1aX3e3ppn4siU9gQJ5y8epZeHyqLINv_B5AWkR7babMQX-5iFLuWMzbhi4kJhMrFQhydNTZz21tImMuggrw8sCc6XJGgaXfEOm_obdosM29wwdq7PLpJGNk=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNWUjVyplsPGcuk_2ep6TESA-x4DOl8JtZkk1JmUA8D6AvsgDLcuqdB6EX1mrC9LnvB3ZvAfFbxC5dhUdWu7Kg_1jNfZlgOVwYvz83TOkUcLfMHGFqtZBqDq-4k8nVz-Uysj4k7vCbSpGIaBPWWd7p_=w2450-h1838-s-no-gm?authuser=0"
+      ],
+      "_actualFullImages": [
+        "https://lh3.googleusercontent.com/pw/AP1GczPH5VAx0na14pJoBr3F804IerAJJrvdoJgaR4PD-fjLtq4ZYGqgVrOFVe1klx4v_Ywux9NriAORyNzMGWDKRbJBgEjNytY30XIiYqdsMRYWRU4ksnMdfLfxf8E4aG7Q6IcQw6wtyq347YMjL6DFADX_=w2450-h1838-s-no-gm?authuser=0",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/p-51/p-51-full-02.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/p-51/p-51-full-03.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual-full/p-51/p-51-full-04.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0018",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "P-82/F-82",
+      "full": "North American F-82 Twin Mustang",
+      "nickname": "Твин Мустанг («Twin Mustang»)"
+    },
+    "info": {
+      "year": 1945,
+      "countries": ["США"],
+      "type": "Двомісний дальній винищувач",
+      "price": "$215154",
+      "description": "Останній поршневий винищувач, ухвалений на озброєння ВПС США. Виконував завдання: винищувач супроводу, нічний та всепогодний перехоплювач, штурмовик для атак наземних цілей. Двохфюзеляжна схема з двома кабінами дозволяла двом пілотам підміняти один одного в ході багатогодинних перельотів"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/w/index.php?title=North_American_F-82_Twin_Mustang&stable=1",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/f/fb/F82_twin_mustang.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczMvQ2qhUWpAfmX6TxHAyiLg6cPvOJgHuOPxkkrxGlz_3RPTfqROCmvElj6Xqr1AHteRCOv70c9aZsnGtaOvovlGcWFH2Yq71_lnEAgwKWtYykbtwarK2uq2-FraSBSxwDfUsBWHKz2I5nYp9mxgXKD2=w1356-h936-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1945-01-01T00:00:00",
+      "end": "1949-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [48],
+      "colorsPrice": {
+        "silverlLight": 0,
+        "silverlDark": "_800",
+        "green": 0,
+        "black": "_790"
+      },
+      "_actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-82-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-82-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-82-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-82-comp-4.jpg"
+      ]
+    }
+  },
+  {
+    "id": "0019",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "YF-23",
+      "full": "Northrop/McDonnell Douglas YF-23",
+      "nickname": "PAV-1: Чорна вдова II («Black Widow II») або Павук («Spider»), PAV-2: Сірий привид («Gray Ghost»)"
+    },
+    "info": {
+      "year": 1989,
+      "countries": ["США"],
+      "type": "Прототип багатоцільового винищувача п'ятого покоління",
+      "price": "~$35–80 млн",
+      "description": "Прототип YF-23 розроблявся з урахуванням вимог ПС США до підвищеної бойової живучості, малопомітності, можливостям польоту на надзвуковій швидкості без використання форсажу і простоті обслуговування. Першочерговим завданням було зниження помітності радіолокації літака. Всього було побудовано два літаки — PAV-1: «Black Widow II» («Чорна вдова II») або ж неофіційна назва «Spider» («Павук») та PAV-2: «Gray Ghost» («Сірий привид»). Прототип YF-23 програв у конкурсі YF-22, який у 2005 році надійшов на озброєння ПС США"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/wiki/Northrop/McDonnell_Douglas_YF-23",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Northrop_YF-23_DFRC.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczMyVtbcrvGChAb4XMmAkP4AiLlVqBc3mQNVafkFxSL7lXsDu-0qu3LNV2-3cMn69gjkKZBuQO1Kp2eMyZDlI-cYxZuha524SBY1zVODOGstdvsdwFKVpIzEsrXuA1XnIyX2yHXoTphzIvpqSQuamjnz=w1333-h1254-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1989-01-01T00:00:00",
+      "end": "1990-01-01T00:00:00"
+    },
+    "model": {
+      "scale": [72],
+      "colorsPrice": {
+        "main": 910
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/yf-23-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/yf-23-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/yf-23-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/yf-23-comp-4.jpg"
+      ],
+      "actualFullImages": [
+        "https://lh3.googleusercontent.com/pw/AP1GczPhfYcxus7U75oiK6kMwOcK5UV5YO-9N4Yf9cqzrz68GWuCgluDRW1twaTtFQGp543w7w9QWxWZFY0dHH2w1D9zwcbl8oZeK5hmtnSJu93T1u3z16dyVAc1NI-Yvkghq0oimYtgeOB4UShV0gvsgDEU=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczM6GGy0L2vSou4aNb8HPV2_Zkrl0nYI9fizpsh8pAKoaGHWJwhGZwOfsnp07SO9IMchCyu0JwdPRA7wu-cugTi15MaryIsFwJi9_7nc8FJ-4wVoCUJi23msc1GCgVhpb04qPc0QW0X-2jNbauPDMdCF=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczO-JWhxcqnHhZG1D5jU9vw3lyIRAe4QMh3BpZOUbTuU_0gNgIRMcK5EPw6XTbueChLbVEP91NWZ0COjKJosOGGhM6ZHD_9uUOClHe15iscNtwmOaLGyDb53AEWVYuYpF0PEPyWm6_N-FHpjruqudVMe=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOwA_xG2NknuHm4sziKdS64IorlnHUY81FeM0vstJF7zE7vRD9IP5iOPURuEbEKFD9G5pxKRph7mGBBG0-x7xiC0Sbm-uviJ18iuMVN31XLEhv2zYR2x2bDXMfN1O7aks4iuxunAB3YfQt9IonJpAHL=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMomhCkYAFx-B5ZWb0XTLWSpI1naVRPn31Y0HFBpAhU4gzjf3ow9ZdSzCw4GmS6xFgwBKLvRHgvLwuPzj9H9t6bdA6hyRb3Ms2gDPqOeQ2KKpx06niwZraj18G9eNbp879szUN3-LH24efWtG5JwRC6=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMR_0lM4emOoLRQZVwWCsN4A8Hfd8ddchk6PLLw8gSJDxyB9PAcr4j7SKhvnK6g51ezYQwu002Pt0d20GtxLvk7dwCx2pXOzbil164yvRwA_PWtvJo6o4fXUV1MgqdnkjLpNbHjhcR1co1C55x-1yp9=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNYQGa1OXMZFiHrg7g9XHpWZPrT4GrmB12bWB6D-k7p3MoEDlSC1E3gv3K8f9CfxrVoXyz_zK88NhVAy4Vmt_SQgXbIEKiaU8hR6GpQmL6N0r7fOa6vLECtqsrV44EpfTmnMUp7tIInRK7UP-ZXLAZv=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMUEE4v6CkZBR2ZnI_rl_EH5N2RND4aDNtqVHXkNzAA4VX9719P4uujY1uEhU-n7ljyUHiAJ0VClpkw1MhI_ocJ-lT2B3rz12-DzqEsg7NSqI8zbOUNk7vfIrGT6VS8GsA7Z4BXK0EJsadb7r9atBej=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNkb6kWzzaVl_RKoTEoKAoZRwYYupArd8tbSC5TP9kFUCazzGOmdGPpwg7pp3rBN0WyaKprrDXDEHA9Ycr6QguCkRBIMiwS1W3JdPe2dMv4h5pTRAcXVstwDABEt-LLMtu-kuS6OxA6hck6PiB1KVzA=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczND6VGEzBrTh3YmRV4Jbtl3_XGnu9KAdSZhz8xNWvKCgsWT8Nkoh8AU9cHKIjPAWbviIiLN7wLqpMQWdZs_-lt-swHRdzNiz_EC0ztfb39VKKLtaWUlOO1CbDyg8shQiwk1hC1-H6oUgb5TY6HIINJ0=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczM9q-QwnsYWt3byp582HWCywr904EqlPZitUOYBM-1VB8lbd4jPMZoJ-9RXRuNnancTHqw2-KGC_il04pp0svAJ4kMm4loVjUqNweJ2gF89v6D9VpV4WAYZYRUPp8wWlLF87BKsjSKD7a5O-6yKHJWV=w2450-h1838-s-no-gm?authuser=0"
+      ]
+    }
+  },
+  {
+    "id": "0020",
+    "aircraftType": "plane",
+    "name": {
+      "brief": "F/A-18F",
+      "full": "F/A-18E/F Super Hornet",
+      "nickname": "Супер Горнет, Супер Шершень («Super Hornet»)"
+    },
+    "info": {
+      "year": 1995,
+      "countries": ["США"],
+      "type": "Палубний винищувач-бомбардувальник та штурмовик",
+      "price": "$65–80 млн",
+      "description": "Двомісний реактивний палубний багатоцільовий винищувач-бомбардувальник та штурмовик четвертого покоління. Літери у назві F/A розшифровуються як Fighter (винищувач) і Attack (штурмовик), що вказує на його здатність однаково ефективно вести повітряний бій та завдавати ударів по наземних чи морських цілях. Часто використовується ВМС США як тактичний повітряний заправник з підвісним контейнером"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/w/index.php?title=McDonnell_Douglas_F/A-18_Hornet",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/f/ff/McDonnell_Douglas_FA-18C_Hornet_of_VMFA-212_in_flight_over_the_South_China_Sea_on_8_October_2003_%286638451%29.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczMA43-s-iX6GvYw19j6_jyPfQUgonBVlDAoZ3qu3Bt4ynypd46a9rdsReWZGFkAJkpysa2uHZXNvzzCAixgXQPTCfyA3eKd-1m2uw4xnlPD0j8tvdrDjCMyjyltcU8KSNOzxbhozwe8lCjHgemuDHcb=w1387-h1386-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "1995-01-01T00:00:00",
+      "end": "now"
+    },
+    "model": {
+      "scale": [72],
+      "colorsPrice": {
+        "lightGray": 920,
+        "lightBlue": 950
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/fa-18f-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/fa-18f-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/fa-18f-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/fa-18f-comp-4.jpg"
+      ],
+      "actualFullImages": [
+        "https://lh3.googleusercontent.com/pw/AP1GczMspQKzqwbaJZu4YKeNEEJ3IzjEAkOaeUD11vxQO-d2CBf6zmnopWDfmWL2ddEiqPjVuCZGSr9Pbb9O0cdm5r5Rw4jBuB4PdSt99TsXEweqWc4gZw36aP6PA95Np6OKPRzqafuODukijua1uw-FtZp3=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczP9PYckrsWdhSs03fwRxedPNNHogF7LoceJiRCJaYiAm8Gd3DCNTY0CHImhJd2lFnR35QYwi8SceTQK7AX-X4hcAd_7i5wyqgD4kHWtabO0LC7yjT5wRkdNr1Z9N9B_ycpQm0HJVYUcc4iYm9VMZs1S=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMX5aowkL-DNVFzWkXQZvsqaX0On9dQs3ahE1luyfOQPVYl1Qqp1xiQ9R7--4hlr-JinIVs3U4Y4nbtU43BKDJLbQ7GCq1V0UH7RCnrPoDWEyjro1SITW0fDCbFBRusNrIpFvob_5fKLWOhBCI1fW34=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNfk3fOEiHPKD0tONucybvNOhZUJGvnDhm9_erIoSvAdcTMTrBWfgJ79Nn-KbgX7IHfbANbL38gOtA6Vsj_lbCRqYLa2TnBqLxRwjQrFW9GtUAOiJ3uOgW9u8FON-nzDnjxVwgafVWJji-llJ1RzeWQ=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOX5n2wJjv1ZXMdSQ5B-IPK6xPYQHhjIoxahhSz4vUKklBRgvaWzdthmTIxNcweovbCmHFx16LFrS5Xvw1wC8WTBrnMdDYBzT-Wd9sqeeu2SHyiCfQIDqgPounsxOqNUsqI1iipEwyVNp0YvKxcXzS_=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPVupK1zDvX4DrgpGayMrZn9--FFPYzeCSyq8PcdI9abCydBGQ2QuqdpS9THd6_Dlu-mSU41X_E0UBXAVdUB47cbDP1H4JJSnI3iRvh0mxsENu0A2op0LIwFH5CAm_vofCDWA3IOpWrERohG6oITHPH=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPC4_t6V4PaWiz56OPwQgQx_vEl9a9fsBFb8qoRg1oryIK5ZGirUNXeJRWdAvFLHzYZ8HtUhiwQ6xXlvTfb7FyG9QYTC9NUQTjR9t0R5vfkQVnh0qXdIugMdSxjtyfzYJdDnHvrflMYbHFq45L6Y44W=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczM_lKZBNlRtA3zjoWpHgz_0DZUfwBR9L1gEdgfEXfwDYdMMgZ7W7mJs6Hst58PJoaVl7tc6rDC2xGrDQQt9gIJK-WVnkJSDlsBYm57iAagTx7lqwZPA5vHgmxMz4104w4W8zvncJx2VOgxl0ukrWwaI=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNwMHuz5ldQEAljV9_jd-5fWf5TNWOWlW_FsQROrJ801YoYiDLqXTIBpX-vjQqms0Km3KQyAhjWNPC_wMPkceyvCjhpZE0tSCgaEb0HFWPcf9ho0gjwJxD9RxQTnRwauVXzIibVzvGDUZIUsF7LjIcQ=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPoytpfLc0Tzjf18U8LU0t9CGvFMtQaldbKFI4UiHutwL_8zfVLs2I0bNdv7zbBMDVusNvIZ-kw5tMgcAV-C79_gXWPmfam6yHva3cxmrQwudqScPoG-zBIMi_Q2NFnUY2kbVXH8LhQLcOA6n1H3ge3=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczM0bXmxKXfB6_a4A1MhmMGeBOSOrCUfJyCBXhArhGrd8wZyNovZha9XDHEj4w2Q82J3KlvqVvSkfwNLnu8UK8vyltSDVgI-oh-RU_tQOFqou59DMOyjYkV_p5k_4xrAVXD6Mzp_grJ8yx1HKDw5L59_=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPbbPIGcMQkNzuZUrv6pWV_zZ03FszEGsVpvD_ocytPvWlu0DpMCVg706CdK1upZen9rOYFRsFESGo4wNuAnDCwEQATu3Wem-1BofhYFFWjtWcGvp3XZHR1VuVkVrn9aJAMsG_4zcGUVgKnjmNcDL5O=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMJd3Zlqadh8oIs6Zuu1vUfl8O0ftasM4v3gI75eszuwdHoUYqpgoZmwkd8UHmDMBqG7Kvep72B_kKehdI_uX3pP8CyUzgzbNTPzOgfxY4kuAQFstpRXqAxommy4vPyPi3JDG2aRVshkjuRG5o52Ph1=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMXloUrcjlqXLp7lwj5ZzG594UI2h5Y7uXoTiRAPd4WllX-wbsuvug27nmcfyZ2G63iiqf1sJaC2fehdONhZlmKIwHTlWD4SilW03tWS0zxysPwevht9tOtNbpdKLy4aU8iekN4AYWn3ZjzzuF7Voix=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNbanfea-wjrexIMf52hku5lT9YVf62yb_RYKTl-v_PbkdvSC-iYGHHqlPzADy-TuV_-AYB1j3_eSwJD4PzfM984itZVHktNnGfBYPj_ybsMo6RsQn0ebDTXJSEYH3e4btNhcz8Y2QGIc8ooYszyHcR=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMoUIGh2Dgso7OaIiQjrrDJp9agq7CIGOLg1XJrYULediuqlXImgMbOF4LBMxoiP0smgjtBG1Bwbv_utcxofSv-TWCpXPPQCIh6SSsFiLAGTbLgqyC4IrhKLlyjBv5x4-Srxg9qVih77A1qEUBY4ifp=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOq4aPlMpb1kfNemQZVX0SXLBDSMz8GV-S7C5Xfgccxb1wMD6L4bjVSg1hRAAdDHxcsSZwfPTuVTgUGfhaemsO5j8y_EFAbDdQJewvAGy7yLWlD7H5alngJBHvylP8e2M0qn31ZUL5zF2lNRf_Ixhib=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczP6x5BBmr2YIjO3v8zVp77WtpFS__JgJIQb1feeIMujhxQJ3lglcQPiD4kowED-zg9DeoCBMGvrAJFJq7vw0-XHbZUfJbAxpazJSI5sFMVJnNxEJoW4Jc7xhGlFJfKJMUJP2kBWDqRh725cV70guXDi=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNwFf8PbwqH0tUNv_0AJmwu8TvRJwfenbw-eNRYnHjOlSDIeNDykDtvD7B7KxAaDKOxhS7wGV7RVQpynRVK6xSIxgxdnspKvO8S1lDn8CS0kqoicWplhUdd7KWmL-GZCjmKl9GsneO_N09gOax4gg34=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczN77PCpjjmLwLF_zuufejO-SXcaNojcLGw1GEDI8ZtPHwTYcGrVqhqXxEXCd-GuAAUXcykrHBTxIriV7JZnRihhGtFAORaIBSSq2esOFVrp2Ub45BaDYuXKL8W2OR2t3pwMI9SJuu17Ak_lwlN-RX_F=w2450-h1838-s-no-gm?authuser=0"
+      ]
+    }
+  },
+  {
+    "id": "0021",
+    "aircraftType": "helicopter",
+    "name": {
+      "brief": "Z-10",
+      "full": "CAIC WZ-10",
+      "nickname": "Changhe Z-10, Лютий Грім («霹雳火», «Пи Ли Хуо»)"
+    },
+    "info": {
+      "year": 2010,
+      "countries": ["Китай"],
+      "type": "Ударний вертоліт",
+      "price": "$25-30 млн",
+      "description": "Перший спеціалізований ударний гелікоптер Китаю. Виконаний за класичною схемою, з тандемним розміщенням екіпажу. Розроблений для потреб Народно-визвольної армії Китаю (НВАК) за участю російського конструкторського бюро імені Камова. Основне призначення - знищення бронетехніки, живої сили та укріплень противника, а також безпосередня вогнева підтримка наземних військ на полі бою"
+    },
+    "url": {
+      "wikipedia": "https://ru.wikipedia.org/w/index.php?title=CAIC_WZ-10&stable=1",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/8/85/PLAAF_Changhe_WZ-10_-_Jordan.jpg",
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczPrFYlSpzwcC4uCXQGk-T3UEglLnQjqEOMFxl-J9mgrQhexhKyNGG_vOOut0uUxB3-ODuxCkq0pZ55wSS-TfH1Z7LVUq5-2jDvifTaNMqwZ1S1178b69RAzTQHu0Otu2h8WVydEwAO63vzXeIFmxTiN=w1319-h1319-s-no-gm?authuser=0"
+    },
+    "manufacturing": {
+      "start": "2010-01-01T00:00:00",
+      "end": "now"
+    },
+    "model": {
+      "scale": [72],
+      "colorsPrice": {
+        "main": 740
+      },
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/z-10-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/z-10-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/z-10-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/z-10-comp-4.jpg"
+      ],
+      "actualFullImages": [
+        "https://lh3.googleusercontent.com/pw/AP1GczMRDPun3mj2QucBDKZmwz4VHqQ-pZyyu21121mHbFSeeDMexN0-RtAa6mvx0HeIwJJ08AWSDF82fdoeD8YcLGIXc09U96ta8BcAi1l3MkudxLi3HJ_OjSf-qqxSH-yiDZwIhs4wjQNXFbbYHrs0MXTQ=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMPir2uaOJMw88eGXtu80366rdq1OKuRO3p2ISHtu0Tv9-AvFsJtWK41Uek1iEA58k81suSy9DBBzBlx5JwqhAZaJTO027qWAD-xq29DpFQ9noQDtOMxGYEVIUJqK_Ta2lfe4SPRbOTFt076nNay8hN=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczM4r77aJBgSp--JWUqiZTLM16q9Yz4JPRjCXdmEzvawqI5ro_hHAR5DzXmVL3dbc4Y8IoYQVb3vmx_k6TT9TvXLBLVWJCC8KdSeTB8H-v-EDPOeqnTxmz-MWYysvWGiYQWuTW6Xa3Egtmqg-8Y2HL3J=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOF8zVYhhm25JQ-hoqZTCX3tV9Zxn4Qn4HnjV8EZXGUj6VeWMC5TRU6LZ4o_R3tdgBEpoNSMmY5sRG6EC_BBI3qK3GOgdNPlPes70ZiIm3SuEesRi635j0_rAczN3WYXqNAZ7auGnf9IEn-6PczeIWI=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPM71HF5XFprhLry-ipafs3fMjOYMZnROcd3LVGSPkvft9hBBlaiCIg2Sr0Huma6r17h5-Tywf3fa2b4eShVS8HZv_QZ78NhAPDIuwV-Lyi7UCB3pNGD6BVrdZqez6ENoeFwT7xvYOK0SRzC1kPo9c3=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOzeYix_YKLx8ooYJTClnk5FO87hZYHL5yKLd_XxfO2ruMj5W52ylzIXr-fTOYbYyRU4C88KIWbi9hWwBEpS35MJE3dUri_yBQmhb7fr82A7eAacB3P-98JuvKFuI9ZdOZBDKrgqdLXihCcsJthkxeL=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMTrq39QuHpk5vkVO1GipmfDS3UrcMbUHV5pTZQ2iFySG6cbTbDPOlov-AZdJE1Vkq-pYfUimMJl67S58iX5ZSRnowj4mwpDie_SirtDRti0lw24jRSvQUpQ8b4SoJDuU0jO0zeQw-QWj3rP-S4K8Jt=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczN_U7AgnPhYvolBXI70dqoYP_GPsnLGFDk3C19Fn8qkWC5CcKNbZJOIVmg-LTPr1b1Pn1bTPN9uz1-dnFqM-LgAJqkuDImHWJhm4yedxRhGG2OL-lVt1BhzDJBDsCGboYd2azqK6MeYWSwSwkZWFmr4=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOQ8--lOo0AyRCP6K1yHmv80ludfihLOyFaNT2sWwjTTTaWVKd91CE2EA8jO3pbX8exj6ePVDddXB66j6oYSK9G9nfNqcAYd6cZWCAzefWUZy_fEKaSfSd2qzv2slCQTOk24atd3u-o7_VzQAkYRgzX=w2450-h1838-s-no-gm?authuser=0"
+      ]
+    }
+  }
+]
