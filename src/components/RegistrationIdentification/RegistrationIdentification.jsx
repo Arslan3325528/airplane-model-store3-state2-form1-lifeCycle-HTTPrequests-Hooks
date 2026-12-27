@@ -22,7 +22,7 @@ export function RegistrationIdentification({
     return (
       <div className={css.boxRegistrationIdentification}>
         <h2
-          style={{ color: "red" }}
+          style={{ color: "darkgreen" }}
           className={`${css.titleRegistrationIdentification} ${css.titleReminderRegistrationIdentification}`}>
           <i>Базу даних ЛА завантажено з резервного JSON-файла 📂</i>
         </h2>

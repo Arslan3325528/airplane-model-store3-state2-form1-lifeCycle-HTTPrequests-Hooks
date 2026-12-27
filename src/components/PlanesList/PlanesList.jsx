@@ -34,18 +34,24 @@ export function PlanesList({
         return (
             <>
                 <h2 className={css.invitation}>❌ {error.message}</h2>
-                {/* <h2 className={css.invitation}>📂 Завантажую базу даних ЛА з резервного файла</h2> */}
                 <div className={css.spinnerBox}>
-                    <ThreeDots
-                        height="90"
-                        // width="max-content"
-                        width="628"
-                        radius="19"
-                        color="#d73681"
-                        ariaLabel="three-dots-loading"
-                        visible={true}
-                    />
-                    <h2 className={css.invitation}>Завантажую базу даних ЛА з резервного файла... 📂 <span><PiArrowsClockwiseBold size="91" className={css.iconSpin} /></span></h2>
+                    <div style={{ margin: "0 auto" }} >
+                        <ThreeDots
+                            height="90"
+                            // width="max-content"
+                            width="628"
+                            radius="19"
+                            color="#9f0000"
+                            ariaLabel="three-dots-loading"
+                            visible={true}
+                        />
+                    </div>
+                    <h2
+                        style={{ color: "darkgreen" }}
+                        className={css.invitation}
+                    >
+                        Завантажую базу даних ЛА з резервного файла... 📂 <span><PiArrowsClockwiseBold size="91" className={css.iconSpin} /></span>
+                    </h2>
                 </div>
             </>
         )

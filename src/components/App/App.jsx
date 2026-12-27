@@ -100,9 +100,8 @@ export class App extends Component {
     //     });
     //     return;
     // };
-
-
-
+    
+    //! 1.1. Якщо під час HTTP-запитів виникла будь-яка помилка крім "Відсутній зв'язок з сервером «aircrafts-DB»"
     if (error && error.message !== "Відсутній зв'язок з сервером «aircrafts-DB»") {
       this.setState({
         loader: false,
@@ -111,12 +110,13 @@ export class App extends Component {
       return;
     };
 
+    //! 1.2. Якщо під час HTTP-запитів виникла помилка "Відсутній зв'язок з сервером «aircrafts-DB»"
     if (error && error.message === "Відсутній зв'язок з сервером «aircrafts-DB»") {
       this.setState({
         error,
       });
 
-      await delay(3000); //! штучна затримка на 3 секунди
+      await delay(2000); //! штучна затримка на 2 секунди
       
       this.setState({
         //! Завантаження завершено
